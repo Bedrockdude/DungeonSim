@@ -118,14 +118,8 @@ object DungeonItems {
 
     fun giveLoadout(player: ServerPlayer, started: Boolean, dungeon: Dungeon) {
         val inv = player.inventory
-        inv.setItem(0, DungeonItem.HYPERION.stack())
-        inv.setItem(1, DungeonItem.ASPECT_OF_THE_VOID.stack())
-        inv.setItem(2, DungeonItem.ENDER_PEARL.stack())
-        inv.setItem(3, DungeonItem.SUPERBOOM_TNT.stack())
-        inv.setItem(4, DungeonItem.SPIRIT_SCEPTRE.stack())
-        inv.setItem(5, DungeonItem.TACTICAL_INSERTION.stack())
-        inv.setItem(6, DungeonItem.TERMINATOR.stack())
-        inv.setItem(7, DungeonItem.DUNGEONBREAKER.stack())
+        // Hotbar layout chosen in the main menu (Dungeon Maker > Inventory).
+        for (i in 0 until Loadout.SLOTS) inv.setItem(i, Loadout.slots[i]?.stack() ?: ItemStack.EMPTY)
         if (started) giveMap(player, dungeon) else inv.setItem(8, DungeonItem.SKYBLOCK_MENU.stack())
     }
 
@@ -213,7 +207,7 @@ object DungeonItems {
             for (p in dungeon.players()) {
                 val slot = (0 until p.inventory.containerSize).firstOrNull { DungeonItem.of(p.inventory.getItem(it)) == DungeonItem.ENDER_PEARL }
                 if (slot != null) p.inventory.getItem(slot).count = 16
-                else if (p.inventory.getItem(2).isEmpty) p.inventory.setItem(2, DungeonItem.ENDER_PEARL.stack())
+                else Loadout.slotOf(DungeonItem.ENDER_PEARL)?.let { s -> if (p.inventory.getItem(s).isEmpty) p.inventory.setItem(s, DungeonItem.ENDER_PEARL.stack()) }
             }
         }
         tickBats(dungeon)

@@ -115,7 +115,7 @@ class Dungeon(val level: ServerLevel, val layout: DungeonLayout, val random: Ran
     fun players(): List<ServerPlayer> = level.players()
 
     fun broadcast(message: Component) = level.server.playerList.broadcastSystemMessage(message, false)
-    fun broadcast(message: String) = broadcast(Component.literal(message))
+    fun broadcast(message: String) = broadcast(LegacyText.of(message))
 
     // ------------------------------------------------------------------------------------------------ build
 
@@ -325,6 +325,7 @@ class Dungeon(val level: ServerLevel, val layout: DungeonLayout, val random: Ran
             }
         }
         MobHealth.tick()
+        if (state == DungeonState.STARTED || state == DungeonState.BLOOD_DONE) FallingFloors.tick(this)
         keys.tick()
         BossPortal.tick(this)
         DungeonItems.tick(this)

@@ -42,7 +42,8 @@ object DevAutoTest {
                 mc.player?.let { p -> p.inventory.selectedSlot = if (step % 2 == 0) 7 else 3; mc.gameMode?.startDestroyBlock(p.blockPosition().below(), net.minecraft.core.Direction.UP) }
                 mc.player?.connection?.sendCommand("dungeonsim tprnext"); wait = 60; step++
             }
-            112 -> { mc.player?.connection?.sendCommand("dungeonsim tpr blood"); wait = 80; step = 8 }
+            112 -> { mc.player?.connection?.sendCommand("dungeonsim tpr trap"); wait = 50; step++ }
+            113 -> { shot(mc, "ds_trap"); mc.player?.connection?.sendCommand("dungeonsim tpr blood"); wait = 80; step = 8 }
             8 -> { shot(mc, "ds_blood"); mc.player?.inventory?.selectedSlot = 8; wait = 40; step++ }
             9 -> { shot(mc, "ds_map"); step++ }
         }

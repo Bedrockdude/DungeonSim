@@ -83,6 +83,7 @@ class DungeonEditorScreen(private val parent: Screen) : Screen(Component.literal
             "Back" to { onClose() },
             "Clear" to { layout.clear(); setStatus("Cleared the grid.") },
             "Generate" to { generate() },
+            "Inventory" to { minecraft.setScreen(LoadoutScreen(this)) },
             "Auto Start" to { layout.autoStart = !layout.autoStart; rebuildWidgets() },
             "Play" to { play() },
         )

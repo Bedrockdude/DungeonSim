@@ -51,6 +51,7 @@ object DungeonSim : ModInitializer {
             dungeon = null
             BossPortal.reset()
             dungeonsim.dungeon.MobHealth.reset()
+            dungeonsim.dungeon.FallingFloors.reset()
             DungeonItems.reset()
             QuizPuzzle.active = null
         }

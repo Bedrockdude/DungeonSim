@@ -63,7 +63,7 @@ class DungeonTabList(private val dungeon: Dungeon) {
             // Hypixel's fake entries are named so they sort in slot order.
             val profile = GameProfile(id, "!${('A' + i / 26)}-${('a' + i % 26)}")
             ClientboundPlayerInfoUpdatePacket.Entry(
-                id, profile, true, 0, GameType.SURVIVAL, Component.literal(text.getOrElse(i) { "" }), false, -i, null,
+                id, profile, true, 0, GameType.SURVIVAL, LegacyText.of(text.getOrElse(i) { "" }), false, -i, null,
             )
         }
         for (p in dungeon.players()) {

@@ -45,6 +45,8 @@ class Room(val dungeon: Dungeon, val data: RoomData, val cells: List<Int>) {
     val secrets = mutableListOf<Secret>()
     /** Spots next to the weak walls a Superboom can blow open (from DungeonRoomsMod's data). */
     val superboomWalls = mutableListOf<BlockPos>()
+    /** Floor blocks that drop away when stepped on (see [FallingFloors]). */
+    val fallingFloor = HashSet<BlockPos>()
     val secretCount get() = secretChests.size + secrets.size
     val foundChests = HashSet<BlockPos>()
     lateinit var behaviour: RoomBehaviour
@@ -169,7 +171,10 @@ class Room(val dungeon: Dungeon, val data: RoomData, val cells: List<Int>) {
             pos.set(cornerX + rotation.rx(x, z), y, cornerZ + rotation.rz(x, z))
             level.setBlock(pos, state, Block.UPDATE_CLIENTS or Block.UPDATE_KNOWN_SHAPE or Block.UPDATE_SKIP_ON_PLACE)
             if (connects(state)) connecting += pos.immutable()
+            if (FallingFloors.matches(name, legacy, y)) fallingFloor += pos.immutable()
         }
+        fallingFloor.retainAll { FallingFloors.hasDrop(dungeon, it) }
+        if (fallingFloor.isNotEmpty()) dungeonsim.DungeonSim.LOGGER.info("[floors] {} has {} falling floor blocks", name, fallingFloor.size)
         // 1.8 worked out wall/fence/bar/pane/stair connections from neighbours instead of storing them, so the
         // converted states have none (a bare wall has no collision at all). Recompute them now everything is placed.
         for (p in connecting) {

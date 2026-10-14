@@ -26,7 +26,8 @@ object Dungeonbreaker {
     fun mine(player: ServerPlayer, dungeon: Dungeon, pos: BlockPos) {
         val level = dungeon.level
         val state = level.getBlockState(pos)
-        if (state.isAir || unbreakable(state)) return
+        // Until Dungeon Recorder data says otherwise, every block type can be broken (doors and puzzle rooms excepted).
+        if (state.isAir) return
         if (dungeon.doors.any { it.contains(pos) }) {
             player.sendOverlayMessage(Component.literal("§cYou can't break doors!")); return
         }
@@ -53,26 +54,6 @@ object Dungeonbreaker {
         level.playSound(null, pos, state.soundType.breakSound, SoundSource.BLOCKS, 1f, 1f)
         level.levelEvent(2001, pos, Block.getId(state))
         showCharges(player)
-    }
-
-    /**
-     * Blocks the Dungeonbreaker won't touch: anything secrets, puzzles or room structure depend on, plus the
-     * "decorative" non-full blocks Hypixel protects (walls, bars, fences, panes, heads, redstone parts, fluids).
-     */
-    private fun unbreakable(state: BlockState): Boolean {
-        val b = state.block
-        return !state.fluidState.isEmpty || b is net.minecraft.world.level.block.WallBlock ||
-            b is net.minecraft.world.level.block.CrossCollisionBlock || b is net.minecraft.world.level.block.FenceGateBlock ||
-            b is net.minecraft.world.level.block.AbstractSkullBlock || b is net.minecraft.world.level.block.LeverBlock ||
-            b is net.minecraft.world.level.block.ButtonBlock || b is net.minecraft.world.level.block.BasePressurePlateBlock ||
-            b is net.minecraft.world.level.block.ChestBlock || b is net.minecraft.world.level.block.HopperBlock ||
-            b is net.minecraft.world.level.block.piston.PistonBaseBlock || b is net.minecraft.world.level.block.piston.PistonHeadBlock ||
-            b is net.minecraft.world.level.block.RedStoneWireBlock || b is net.minecraft.world.level.block.DiodeBlock ||
-            b is net.minecraft.world.level.block.RedstoneTorchBlock || b is net.minecraft.world.level.block.RedstoneLampBlock ||
-            b is net.minecraft.world.level.block.DoorBlock || b is net.minecraft.world.level.block.TrapDoorBlock ||
-            b is net.minecraft.world.level.block.LadderBlock || b is net.minecraft.world.level.block.SignBlock ||
-            b is net.minecraft.world.level.block.BarrierBlock || state.`is`(Blocks.BEDROCK) || state.`is`(Blocks.COAL_BLOCK) ||
-            state.`is`(Blocks.EMERALD_BLOCK) || state.`is`(Blocks.REDSTONE_BLOCK) || state.`is`(Blocks.SPAWNER)
     }
 
     private fun showCharges(player: ServerPlayer) {
