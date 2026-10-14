@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "dungeonsim.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "SwingMixin",
+    "FluidFreezeMixin",
+    "MapDataAccessor",
+    "ServerBrandMixin",
+    "FireFreezeMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
