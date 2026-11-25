@@ -1,5 +1,6 @@
 package dungeonsim.dungeon
 
+import dungeonsim.SimOptions
 import dungeonsim.layout.DoorType
 import net.minecraft.core.BlockPos
 import net.minecraft.network.chat.Component
@@ -58,6 +59,7 @@ class KeyManager(private val dungeon: Dungeon) {
 
     fun onRoomCompleted(room: Room) {
         val types = pending.remove(room) ?: return
+        if (SimOptions.doorTest) return
         val level = dungeon.level
         val center = room.centerOf(room.cells.first())
         val base = room.lastMobDeath ?: room.findFloor(level, center.x, center.z) ?: center

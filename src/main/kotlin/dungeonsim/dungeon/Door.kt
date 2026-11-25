@@ -1,5 +1,6 @@
 package dungeonsim.dungeon
 
+import dungeonsim.SimOptions
 import com.mojang.math.Transformation
 import dungeonsim.data.RoomRegistry
 import dungeonsim.layout.DoorSlot
@@ -26,6 +27,8 @@ class Door(val slot: DoorSlot, val type: DoorType) {
 
     var isOpen = type == DoorType.NORMAL
         private set
+    /** Clicks so far while [SimOptions.doorTest] is on. */
+    var testClicks = 0
 
     lateinit var roomA: Room
     lateinit var roomB: Room
@@ -66,16 +69,16 @@ class Door(val slot: DoorSlot, val type: DoorType) {
         fill(level, if (isOpen) Blocks.AIR.defaultBlockState() else doorBlock, x - 1, 69, z - 1, x + 1, 72, z + 1)
     }
 
-    fun canOpen(dungeon: Dungeon) = !isOpen && when (type) {
+    fun canOpen(dungeon: Dungeon) = !isOpen && (SimOptions.doorTest || when (type) {
         DoorType.WITHER -> dungeon.witherKeys > 0
         DoorType.BLOOD -> dungeon.bloodKeys > 0
         else -> true
-    }
+    })
 
     /** Opens the door with the sinking-block animation from Hypixel. */
     fun open(dungeon: Dungeon) {
         if (isOpen) return
-        when (type) {
+        if (!SimOptions.doorTest) when (type) {
             DoorType.WITHER -> dungeon.witherKeys--
             DoorType.BLOOD -> dungeon.bloodKeys--
             else -> {}
@@ -114,6 +117,7 @@ class Door(val slot: DoorSlot, val type: DoorType) {
     }
 
     companion object {
+        const val TEST_CLICKS = 5
         const val FLAGS = Block.UPDATE_CLIENTS or Block.UPDATE_KNOWN_SHAPE or Block.UPDATE_SKIP_ON_PLACE
 
         fun fill(level: ServerLevel, state: BlockState, x0: Int, y0: Int, z0: Int, x1: Int, y1: Int, z1: Int) {

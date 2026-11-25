@@ -19,6 +19,38 @@ import net.minecraft.world.level.block.Block
 import net.minecraft.world.level.block.Blocks
 import java.util.UUID
 
+/**
+ * Slides real blocks by [rise] blocks over [ticks] ticks, like the door animation: each block becomes a barrier with a
+ * block display on it, then air once the display has finished moving.
+ */
+fun slideBlocks(dungeon: Dungeon, positions: List<BlockPos>, rise: Float, ticks: Int) {
+    val level = dungeon.level
+    val displays = mutableListOf<net.minecraft.world.entity.Display.BlockDisplay>()
+    for (pos in positions) {
+        val state = level.getBlockState(pos)
+        if (state.isAir) continue
+        level.setBlock(pos, Blocks.BARRIER.defaultBlockState(), Block.UPDATE_CLIENTS)
+        val display = EntityType.BLOCK_DISPLAY.create(level, EntitySpawnReason.TRIGGERED) ?: continue
+        display.snapTo(pos.x.toDouble(), pos.y.toDouble(), pos.z.toDouble(), 0f, 0f)
+        display.setBlockState(state)
+        display.addTag(Dungeon.ENTITY_TAG)
+        level.addFreshEntity(display)
+        displays += display
+    }
+    // Start on a later tick so clients have the starting transformation first.
+    dungeon.schedule(2) {
+        displays.forEach {
+            it.setTransformationInterpolationDelay(0)
+            it.setTransformationInterpolationDuration(ticks)
+            it.setTransformation(com.mojang.math.Transformation(org.joml.Vector3f(0f, rise, 0f), org.joml.Quaternionf(), org.joml.Vector3f(1f, 1f, 1f), org.joml.Quaternionf()))
+        }
+    }
+    dungeon.schedule(ticks + 2) {
+        positions.forEach { if (level.getBlockState(it).`is`(Blocks.BARRIER)) level.setBlock(it, Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS) }
+        displays.forEach { it.discard() }
+    }
+}
+
 /** Ice Fill: port of RustClear's ice_fill.rs. Walk over every ice block of a layer without stepping back. */
 class IceFillPuzzle(override val room: Room) : RoomBehaviour {
     private val dungeon get() = room.dungeon
@@ -91,10 +123,15 @@ class IceFillPuzzle(override val room: Room) : RoomBehaviour {
                 } else spawnLayer()
             }
             false -> {
-                // Reset this layer's ice; the obstacles are part of the room and stay.
-                ice.forEach { dungeon.level.setBlock(it, Blocks.ICE.defaultBlockState(), Block.UPDATE_CLIENTS) }
+                // The layer's floor breaks so everyone on it falls through, then the ice comes back two seconds
+                // later. The obstacles are part of the room and stay.
+                for (p in ice) {
+                    dungeon.level.levelEvent(net.minecraft.world.level.block.LevelEvent.PARTICLES_DESTROY_BLOCK, p, Block.getId(Blocks.ICE.defaultBlockState()))
+                    dungeon.level.setBlock(p, Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS)
+                }
+                dungeon.level.playSound(null, ice.first(), SoundEvents.GLASS_BREAK, SoundSource.BLOCKS, 1f, 1f)
                 active = false
-                respawnIn = 20
+                respawnIn = 40
             }
             null -> {}
         }
@@ -103,11 +140,12 @@ class IceFillPuzzle(override val room: Room) : RoomBehaviour {
     private fun complete() {
         dungeon.complete(room)
         dungeon.broadcast("§aPUZZLE SOLVED! §eIce Fill§a has been completed.")
-        // Raise the iron bar gate at the end.
-        for (x in 13..17) for (y in 74..79) {
-            dungeon.level.setBlock(room.worldPos(x, y, 27), Blocks.AIR.defaultBlockState(), Block.UPDATE_CLIENTS)
+        // Raise the iron bar gate at the end, sliding up like RustClear's (and Hypixel's) moving blocks.
+        val gate = (13..17).flatMap { x -> (74..79).map { y -> room.worldPos(x, y, 27) } }
+        slideBlocks(dungeon, gate, rise = 4f, ticks = 20)
+        for (i in 0 until 50 step 5) dungeon.schedule(i) {
+            dungeon.level.playSound(null, room.worldPos(14, 74, 27), SoundEvents.WOODEN_BUTTON_CLICK_ON, SoundSource.BLOCKS, 2f, 0.5f)
         }
-        dungeon.level.playSound(null, room.worldPos(14, 74, 27), SoundEvents.WOODEN_TRAPDOOR_OPEN, SoundSource.BLOCKS, 2f, 0.5f)
     }
 
     companion object {
@@ -123,24 +161,42 @@ class IceFillPuzzle(override val room: Room) : RoomBehaviour {
 }
 
 /**
- * Higher/Lower blaze. Ten blazes float in the room; kill them lowest health first (Lower) or highest first (Upper).
- * Killing one out of order fails the puzzle, like Hypixel. As on Hypixel the health sits on an armor stand above each
- * blaze ("[Lv15] ♨ Blaze 12,345/12,345❤"), which is what blaze solver mods read.
+ * Higher/Lower blaze. Ten blazes hang in a spiral around the room's centre column; kill them lowest health first
+ * (Blaze Lower) or highest first (Blaze Upper). Killing one out of order fails the puzzle, like Hypixel. The health
+ * sits on an armor stand 2 blocks above each blaze ("[Lv15] ♨ Blaze 2,345/2,345❤"), which is what solver mods read.
+ *
+ * Layout and chest movement are taken from a recorded Hypixel run: blazes 4 blocks apart vertically, alternating
+ * between the four spots 2 blocks off the centre, and the secret chest on the centre chain moving 1 block every
+ * 5 ticks towards a height that advances ~5 blocks per kill (49 blocks for the whole puzzle). In Blaze Lower the
+ * chest climbs the chain, eating the bars; Blaze Upper is the mirror image, the chest lowering into the pit and
+ * leaving chain behind it.
  */
 class BlazePuzzle(room: Room, private val ascending: Boolean) : MobTrackingRoom(room) {
-    private class PuzzleBlaze(val blaze: Blaze, val hp: Int, val tag: net.minecraft.world.entity.decoration.ArmorStand?, val baseY: Double)
+    private class PuzzleBlaze(val blaze: Blaze, val hp: Int, val tag: net.minecraft.world.entity.decoration.ArmorStand?)
 
     private val blazes = mutableListOf<PuzzleBlaze>()
+    private var total = 0
     private var failed = false
+
+    /** Blaze Lower's chest sits on the floor and climbs; Blaze Upper's hangs over the pit and lowers. */
+    private val climbs get() = ascending
+    private val chestStartY get() = if (climbs) 70 else 69
+    private var chest: BlockPos? = null
+    private var chestTarget = 0
 
     override fun onDiscover() {
         val level = dungeon.level
-        val spots = room.airSpots(level, 10, dungeon.random)
-        if (spots.isEmpty()) { dungeon.complete(room); return }
-        val values = (1_000..40_000).shuffled(dungeon.random).take(spots.size)
-        for ((pos, hp) in spots.zip(values)) {
+        // Blaze Lower: 77, 81 .. 113 above the floor. Blaze Upper: 62, 58 .. 26 down in the pit.
+        val heights = (0 until 10).map { if (climbs) 77 + it * 4 else 62 - it * 4 }
+        val offsets = listOf(-2 to 0, 0 to 2, 2 to 0, 0 to -2)
+        val values = (2_000..4_000).shuffled(dungeon.random).take(heights.size)
+        for ((i, y) in heights.withIndex()) {
+            val (ox, oz) = offsets[i % offsets.size]
+            val hp = values[i]
             val blaze = EntityType.BLAZE.create(level, EntitySpawnReason.MOB_SUMMONED) as? Blaze ?: continue
-            blaze.snapTo(pos.x + 0.5, pos.y - 0.5, pos.z + 0.5, dungeon.random.nextFloat() * 360f, 0f)
+            val rx = 15.0 + ox
+            val rz = 15.0 + oz
+            blaze.snapTo(room.worldX(rx, rz), y.toDouble(), room.worldZ(rx, rz), dungeon.random.nextFloat() * 360f, 0f)
             blaze.setNoAi(true)
             blaze.isNoGravity = true
             blaze.isSilent = true
@@ -156,29 +212,41 @@ class BlazePuzzle(room: Room, private val ascending: Boolean) : MobTrackingRoom(
                 it.entityData.set(net.minecraft.world.entity.decoration.ArmorStand.DATA_CLIENT_FLAGS, net.minecraft.world.entity.decoration.ArmorStand.CLIENT_FLAG_MARKER.toByte())
                 it.addTag(Dungeon.ENTITY_TAG)
                 val n = "%,d".format(java.util.Locale.US, hp)
-                it.customName = Component.literal("§e[Lv15] §c♨ Blaze §a$n§f/§a$n§c❤")
-                it.snapTo(blaze.x, blaze.y + blaze.bbHeight, blaze.z, 0f, 0f)
+                // Styled, not a literal with § codes: solver mods match getString() against "^\[Lv15].*Blaze x/y❤$".
+                it.customName = dungeonsim.dungeon.LegacyText.of("§8[§7Lv15§8] §4♨ §cBlaze §a$n§f/§a$n§c❤")
+                it.snapTo(blaze.x, blaze.y + 2.0, blaze.z, 0f, 0f)
                 level.addFreshEntity(it)
             }
-            blazes += PuzzleBlaze(blaze, hp, tag, blaze.y)
+            blazes += PuzzleBlaze(blaze, hp, tag)
             mobs += blaze
         }
+        total = blazes.size
+        if (total == 0) { dungeon.complete(room); return }
         blazes.sortBy { it.hp }
         if (!ascending) blazes.reverse()
+        chest = room.worldPos(15, chestStartY, 15).takeIf { it in room.secretChests }
+        chestTarget = chestStartY
     }
 
     override fun tick() {
-        if (room.status == RoomStatus.DISCOVERED) {
-            // Hypixel's blazes bob gently in place.
-            val t = dungeon.ticks / 10.0
-            for ((i, b) in blazes.withIndex()) {
-                if (!b.blaze.isAlive) continue
-                val y = b.baseY + Math.sin(t + i) * 0.25
-                b.blaze.teleportTo(b.blaze.x, y, b.blaze.z)
-                b.tag?.teleportTo(b.blaze.x, y + b.blaze.bbHeight, b.blaze.z)
-            }
-        }
+        if (dungeon.ticks % 5 == 0) moveChest()
         super.tick()
+    }
+
+    /** Steps the chest one block towards [chestTarget]. */
+    private fun moveChest() {
+        val from = chest ?: return
+        if (from.y == chestTarget || from in room.hiddenChests) return
+        val level = dungeon.level
+        val state = level.getBlockState(from)
+        if (!state.`is`(Blocks.CHEST) && !state.`is`(Blocks.TRAPPED_CHEST)) { chest = null; return }
+        val to = if (chestTarget > from.y) from.above() else from.below()
+        level.setBlock(to, state, Block.UPDATE_CLIENTS)
+        level.setBlock(from, if (climbs) Blocks.AIR.defaultBlockState() else Blocks.IRON_BARS.defaultBlockState(), Block.UPDATE_CLIENTS)
+        val i = room.secretChests.indexOf(from)
+        if (i >= 0) room.secretChests[i] = to
+        if (room.foundChests.remove(from)) room.foundChests += to
+        chest = to
     }
 
     override fun allowDamage(entity: LivingEntity, source: DamageSource): Boolean {
@@ -196,7 +264,11 @@ class BlazePuzzle(room: Room, private val ascending: Boolean) : MobTrackingRoom(
             blazes.clear()
             mobs.clear()
             dungeon.complete(room, failed = true)
+            return true
         }
+        val killed = total - blazes.size
+        val travel = Math.round(killed * CHEST_TRAVEL / total.toFloat())
+        chestTarget = if (climbs) chestStartY + travel else chestStartY - travel
         return true
     }
 
@@ -204,6 +276,112 @@ class BlazePuzzle(room: Room, private val ascending: Boolean) : MobTrackingRoom(
         if (failed) return
         dungeon.broadcast("§aPUZZLE SOLVED! §eBlaze§a has been completed.")
         dungeon.complete(room)
+    }
+
+    companion object {
+        private const val CHEST_TRAVEL = 49
+    }
+}
+
+/**
+ * Ice Path: hit the silverfish to send it sliding across the packed ice, away from you, until it hits a stone. Get it
+ * out through the gap at the far end. The obstacles are the room's own stones; the start is a random open tile that
+ * can actually reach the exit, so solver mods (which path-find from the silverfish to the exit) always find a route.
+ */
+class IcePathPuzzle(override val room: Room) : RoomBehaviour {
+    private val dungeon get() = room.dungeon
+    private val open = HashSet<BlockPos>()
+    private val exit = HashSet<BlockPos>()
+    private var fish: net.minecraft.world.entity.monster.Silverfish? = null
+    private val slide = ArrayDeque<BlockPos>()
+    private var at: BlockPos? = null
+    private var solved = false
+
+    override fun onDiscover() {
+        val level = dungeon.level
+        for (x in 7..23) for (z in 8..24) {
+            val p = room.worldPos(x, 67, z)
+            if (level.getBlockState(p).isAir && level.getBlockState(p.below()).`is`(Blocks.PACKED_ICE)) open += p
+        }
+        for (x in 14..16) room.worldPos(x, 67, 25).let { if (level.getBlockState(it).isAir) exit += it }
+        if (open.isEmpty() || exit.isEmpty()) { dungeon.complete(room); return }
+
+        val moves = distances()
+        val far = room.worldPos(15, 67, 8)
+        val start = moves.filter { it.value in 3..12 }.keys.sortedBy { it.distSqr(far) }.take(12).randomOrNull(dungeon.random)
+            ?: moves.maxByOrNull { it.value }?.key ?: run { dungeon.complete(room); return }
+        val f = EntityType.SILVERFISH.create(level, EntitySpawnReason.MOB_SUMMONED) as? net.minecraft.world.entity.monster.Silverfish ?: return
+        f.snapTo(start.x + 0.5, start.y.toDouble(), start.z + 0.5, 0f, 0f)
+        f.setNoAi(true)
+        f.isNoGravity = true
+        f.setPersistenceRequired()
+        f.addTag(Dungeon.ENTITY_TAG)
+        level.addFreshEntity(f)
+        fish = f
+        at = start
+    }
+
+    /** Where the silverfish stops when pushed from [from] towards [dir], or null if it doesn't move. */
+    private fun slideFrom(from: BlockPos, dir: net.minecraft.core.Direction): List<BlockPos> {
+        val path = mutableListOf<BlockPos>()
+        var p = from
+        while (true) {
+            val next = p.relative(dir)
+            if (next in exit) { path += next; return path }
+            if (next !in open) return path
+            path += next
+            p = next
+        }
+    }
+
+    /** Fewest pushes from each tile to the exit (tiles that can't reach it are absent). */
+    private fun distances(): Map<BlockPos, Int> {
+        val result = HashMap<BlockPos, Int>()
+        for (startTile in open) {
+            val seen = hashMapOf(startTile to 0)
+            val queue = ArrayDeque(listOf(startTile))
+            search@ while (queue.isNotEmpty()) {
+                val cur = queue.removeFirst()
+                for (dir in net.minecraft.core.Direction.Plane.HORIZONTAL) {
+                    val path = slideFrom(cur, dir)
+                    val end = path.lastOrNull() ?: continue
+                    if (end in exit) { result[startTile] = seen.getValue(cur) + 1; break@search }
+                    if (end !in seen) { seen[end] = seen.getValue(cur) + 1; queue += end }
+                }
+            }
+        }
+        return result
+    }
+
+    override fun allowDamage(entity: LivingEntity, source: DamageSource): Boolean {
+        val f = fish ?: return true
+        if (entity !== f) return true
+        val player = source.entity as? ServerPlayer ?: return false
+        val from = at ?: return false
+        if (solved || slide.isNotEmpty()) return false
+        // Pushed straight away from whoever hit it, along the dominant axis.
+        val dx = f.x - player.x
+        val dz = f.z - player.z
+        val dir = if (Math.abs(dx) > Math.abs(dz)) (if (dx > 0) net.minecraft.core.Direction.EAST else net.minecraft.core.Direction.WEST)
+            else (if (dz > 0) net.minecraft.core.Direction.SOUTH else net.minecraft.core.Direction.NORTH)
+        slide.addAll(slideFrom(from, dir))
+        if (slide.isNotEmpty()) dungeon.level.playSound(null, f.blockPosition(), SoundEvents.SILVERFISH_HURT, SoundSource.HOSTILE, 1f, 1f)
+        return false
+    }
+
+    override fun tick() {
+        val f = fish ?: return
+        val next = slide.removeFirstOrNull() ?: return
+        f.teleportTo(next.x + 0.5, next.y.toDouble(), next.z + 0.5)
+        at = next
+        if (next in exit && !solved) {
+            solved = true
+            slide.clear()
+            dungeon.broadcast("§aPUZZLE SOLVED! §eIce Path§a has been completed.")
+            dungeon.complete(room)
+            dungeon.level.playSound(null, next, SoundEvents.PLAYER_LEVELUP, SoundSource.BLOCKS, 1f, 1f)
+            dungeon.schedule(20) { f.discard() }
+        }
     }
 }
 

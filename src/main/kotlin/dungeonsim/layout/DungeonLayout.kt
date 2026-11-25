@@ -40,6 +40,10 @@ class DungeonLayout {
     val rooms = mutableListOf<PlacedRoom>()
     val doors = linkedMapOf<DoorSlot, DoorType>()
     var autoStart = true
+    /** Route Studio: the room this layout shows off (all its doors open, no mobs, the player starts inside it). */
+    var studio: String? = null
+    /** Boss practice: the boss phase players are sent straight into ("p5", or "p5:dragons" for one of its shortcuts). */
+    var boss: String? = null
 
     fun roomAt(cell: Int) = rooms.firstOrNull { cell in it.cells }
 
@@ -51,6 +55,8 @@ class DungeonLayout {
         rooms.forEach { c.rooms += PlacedRoom(it.info, it.cells.toMutableList()) }
         c.doors.putAll(doors)
         c.autoStart = autoStart
+        c.studio = studio
+        c.boss = boss
     }
 
     fun canPlace(cells: List<Int>, ignore: PlacedRoom? = null) =
@@ -160,6 +166,8 @@ class DungeonLayout {
 
     fun serialize(): String = buildString {
         append("O|autostart|").append(autoStart).append('\n')
+        studio?.let { append("O|studio|").append(it).append('\n') }
+        boss?.let { append("O|boss|").append(it).append('\n') }
         rooms.forEach { r -> append("R|").append(r.info.name).append('|').append(r.cells.joinToString(",")).append('\n') }
         doors.forEach { (s, t) -> append("D|").append(s.a).append('|').append(s.b).append('|').append(t.name).append('\n') }
     }
@@ -175,7 +183,11 @@ class DungeonLayout {
                         layout.rooms += PlacedRoom(info, p[2].split(',').map { it.toInt() }.toMutableList())
                     }
                     "D" -> layout.doors[DoorSlot.of(p[1].toInt(), p[2].toInt())] = DoorType.valueOf(p[3])
-                    "O" -> if (p[1] == "autostart") layout.autoStart = p[2].toBoolean()
+                    "O" -> when (p[1]) {
+                        "autostart" -> layout.autoStart = p[2].toBoolean()
+                        "studio" -> layout.studio = p[2]
+                        "boss" -> layout.boss = p[2]
+                    }
                 }
             }
             return layout
@@ -224,6 +236,59 @@ class DungeonLayout {
                 val shape = RoomShape.fromSegments(segs, if (cells.size == 1) layout.doorMask(cells[0]) else 0)
                 val info = pick(RoomType.NORMAL, shape, used, random) ?: continue
                 layout.rooms += PlacedRoom(info, cells)
+            }
+            layout.sanitize()
+            return layout
+        }
+
+        /** Rooms a run can pass through (two doors or more), in the order the Route Studio goes through them. */
+        fun studioRooms(): List<RoomInfo> = RoomRegistry.rooms
+            .filter { (it.type == RoomType.NORMAL || it.type == RoomType.FAIRY || it.type == RoomType.RARE) && it.shape != RoomShape.ONE_BY_ONE_END }
+            .sortedBy { it.name.lowercase() }
+
+        /**
+         * A layout with [info] in the middle and a small room on the far side of every door it can have, so every door
+         * pair can be walked: the Route Studio. One of the small rooms is the entrance; all doors are plain open ones.
+         */
+        fun studio(info: RoomInfo): DungeonLayout {
+            val layout = DungeonLayout()
+            layout.studio = info.name
+            layout.autoStart = true
+            val shape = info.shape.cells
+            val width = shape.maxOf { it.first } + 1
+            val depth = shape.maxOf { it.second } + 1
+            val x0 = (GRID - width) / 2
+            val z0 = (GRID - depth) / 2
+            val cells = shape.map { (dx, dz) -> cellIndex(x0 + dx, z0 + dz) }
+            layout.rooms += PlacedRoom(info, cells.toMutableList())
+            // N, E, S, W; a 1x1 only has the openings its shape has.
+            val dirs = listOf(0 to -1, 1 to 0, 0 to 1, -1 to 0)
+            val openings = when (info.shape) {
+                RoomShape.ONE_BY_ONE_STRAIGHT -> listOf(0, 2)
+                RoomShape.ONE_BY_ONE_BEND -> listOf(0, 1)
+                RoomShape.ONE_BY_ONE_TRIPLE -> listOf(0, 1, 2)
+                else -> listOf(0, 1, 2, 3)
+            }
+            val fillers = linkedMapOf<Int, Int>()
+            for (cell in cells) for (d in openings) {
+                val (dx, dz) = dirs[d]
+                val nx = cell % GRID + dx
+                val nz = cell / GRID + dz
+                if (nx !in 0 until GRID || nz !in 0 until GRID) continue
+                val other = cellIndex(nx, nz)
+                if (other in cells) continue
+                layout.doors[DoorSlot.of(cell, other)] = DoorType.NORMAL
+                fillers[other] = (fillers[other] ?: 0) + 1
+            }
+            val used = mutableSetOf(info.name)
+            var entrance = false
+            for ((cell, doors) in fillers) {
+                val mask = layout.doorMask(cell)
+                val fillerShape = RoomShape.fromSegments(listOf(cell % GRID to cell / GRID), mask)
+                val type = if (!entrance && doors == 1) RoomType.ENTRANCE else RoomType.NORMAL
+                if (type == RoomType.ENTRANCE) entrance = true
+                val filler = pick(type, fillerShape, used, Random(cell)) ?: continue
+                layout.rooms += PlacedRoom(filler, mutableListOf(cell))
             }
             layout.sanitize()
             return layout

@@ -40,6 +40,7 @@ object RoomBehaviours {
         room.type == RoomType.YELLOW -> MinibossRoom(room)
         room.name.equals("King Midas", true) -> MinibossRoom(room, Miniboss.KING_MIDAS)
         room.name.equals("Ice Fill", true) -> IceFillPuzzle(room)
+        room.name.equals("Ice Path", true) -> IcePathPuzzle(room)
         room.name.equals("Blaze Lower", true) -> BlazePuzzle(room, ascending = true)
         room.name.equals("Blaze Upper", true) -> BlazePuzzle(room, ascending = false)
         room.name.equals("Quiz", true) -> QuizPuzzle(room)
@@ -91,28 +92,121 @@ abstract class MobTrackingRoom(final override val room: Room) : RoomBehaviour {
 
     protected open fun onCleared() = dungeon.complete(room)
 
-    protected fun spawn(kind: MobKind, pos: BlockPos, nameOverride: String? = null, health: Double? = null, starred: Boolean = true): LivingEntity? {
-        val level = dungeon.level
-        val mob = kind.type.create(level, EntitySpawnReason.MOB_SUMMONED) as? Mob ?: return null
-        mob.snapTo(pos.x + 0.5, pos.y.toDouble(), pos.z + 0.5, dungeon.random.nextFloat() * 360f, 0f)
-        mob.setPersistenceRequired()
-        mob.getAttribute(Attributes.ATTACK_DAMAGE)?.baseValue = kind.attack
-        kind.speed?.let { mob.getAttribute(Attributes.MOVEMENT_SPEED)?.baseValue = it }
-        mob.addTag(Dungeon.ENTITY_TAG)
-        // A helmet stops skeletons/zombies burning; kinds with their own gear overwrite it.
-        mob.setItemSlot(EquipmentSlot.HEAD, ItemStack(Items.LEATHER_HELMET))
-        kind.weapon?.let { mob.setItemSlot(EquipmentSlot.MAINHAND, ItemStack(it)) }
-        kind.gear.forEach { (slot, stack) -> mob.setItemSlot(slot, stack.copy()) }
-        EquipmentSlot.entries.forEach { mob.setDropChance(it, 0f) }
-        if (kind.baby) mob.isBaby = true
-        level.addFreshEntity(mob)
+    protected fun spawn(
+        kind: MobKind, pos: BlockPos, nameOverride: String? = null, health: Double? = null, starred: Boolean = true, yaw: Float? = null,
+    ): LivingEntity? {
+        val name = nameOverride ?: kind.displayName
         val hp = health ?: if (starred) kind.health else kind.health / 3
-        dungeonsim.dungeon.MobHealth.register(mob, nameOverride ?: kind.displayName, hp, starred)
+        val mob = spawnMob(MobLooks.carrier(kind.displayName) ?: kind.type, name, pos, yaw, kind.attack, hp, starred) { mob ->
+            kind.speed?.let { mob.getAttribute(Attributes.MOVEMENT_SPEED)?.baseValue = it }
+            kind.weapon?.let { mob.setItemSlot(EquipmentSlot.MAINHAND, ItemStack(it)) }
+            kind.gear.forEach { (slot, stack) -> mob.setItemSlot(slot, stack.copy()) }
+            if (kind.baby) mob.isBaby = true
+            MobLooks.apply(mob, kind.displayName)
+        }
+        return mob
+    }
+
+    protected fun spawnBoss(boss: Miniboss, pos: BlockPos, yaw: Float? = null): LivingEntity? =
+        spawnMob(MobLooks.carrier(boss.displayName) ?: boss.type, boss.displayName, pos, yaw, boss.attack, boss.health, true) { mob ->
+            mob.setItemSlot(EquipmentSlot.MAINHAND, ItemStack(boss.weapon))
+            boss.gear.forEach { (slot, stack) -> mob.setItemSlot(slot, stack.copy()) }
+            MobLooks.apply(mob, boss.displayName)
+        }
+
+    private fun spawnMob(
+        type: EntityType<*>, name: String, pos: BlockPos, yaw: Float?, attack: Double, hp: Double, starred: Boolean, dress: (Mob) -> Unit,
+    ): LivingEntity? {
+        if (!dungeonsim.SimOptions.mobSpawns || dungeon.layout.studio != null) return null
+        val level = dungeon.level
+        val mob = type.create(level, EntitySpawnReason.MOB_SUMMONED) as? Mob ?: return null
+        val facing = yaw ?: (dungeon.random.nextFloat() * 360f)
+        mob.snapTo(pos.x + 0.5, pos.y.toDouble(), pos.z + 0.5, facing, 0f)
+        mob.yHeadRot = facing
+        mob.yBodyRot = facing
+        mob.setPersistenceRequired()
+        mob.getAttribute(Attributes.ATTACK_DAMAGE)?.baseValue = attack
+        mob.addTag(Dungeon.ENTITY_TAG)
+        // A helmet stops skeletons/zombies burning; mobs with their own gear overwrite it.
+        mob.setItemSlot(EquipmentSlot.HEAD, ItemStack(Items.LEATHER_HELMET))
+        dress(mob)
+        EquipmentSlot.entries.forEach { mob.setDropChance(it, 0f) }
+        level.addFreshEntity(mob)
+        dungeonsim.dungeon.MobHealth.register(mob, name, hp, starred)
         if (starred) {
             mobs += mob
             homes[mob] = pos
         }
         return mob
+    }
+
+    /** Recorded spawn position in this room, nudged up out of slabs/stairs the recorded feet position can land in. */
+    protected fun recordedPos(s: MobSpawnData.Spawn): BlockPos {
+        val level = dungeon.level
+        var pos = room.worldPos(s.x, s.y, s.z)
+        var tries = 0
+        while (tries++ < 3 && !(level.getBlockState(pos).getCollisionShape(level, pos).isEmpty && level.getBlockState(pos.above()).getCollisionShape(level, pos.above()).isEmpty)) pos = pos.above()
+        return pos
+    }
+
+    protected fun recordedYaw(s: MobSpawnData.Spawn) = s.yaw?.let { room.rotation.rotateYaw(it) }
+}
+
+/**
+ * How each mob looks on Hypixel (entity, armour, dye colours, skull skins), recorded from real runs
+ * (see tools/extract_mob_data.py). Hypixel draws some mobs as fake players; their skins aren't in the recordings, so
+ * they become zombies (skeletons if they shoot) wearing the recorded gear.
+ */
+object MobLooks {
+    private class Look(val entity: String, val equipment: Map<EquipmentSlot, ItemStack>)
+
+    private val SLOTS = mapOf(
+        "mainhand" to EquipmentSlot.MAINHAND, "offhand" to EquipmentSlot.OFFHAND, "head" to EquipmentSlot.HEAD,
+        "chest" to EquipmentSlot.CHEST, "legs" to EquipmentSlot.LEGS, "feet" to EquipmentSlot.FEET,
+    )
+
+    private val looks: Map<String, Look> by lazy {
+        val path = net.fabricmc.loader.api.FabricLoader.getInstance().getModContainer(dungeonsim.DungeonSim.MOD_ID).orElseThrow()
+            .findPath("data/dungeonsim/mob_appearance.json").orElse(null) ?: return@lazy emptyMap()
+        val json = com.google.gson.JsonParser.parseString(java.nio.file.Files.readString(path)).asJsonObject
+        json.entrySet().associate { (name, v) ->
+            val o = v.asJsonObject
+            val gear = o.getAsJsonObject("equipment").entrySet().mapNotNull { (slot, item) ->
+                val s = SLOTS[slot] ?: return@mapNotNull null
+                s to item(item.asJsonObject)
+            }.toMap()
+            name.lowercase() to Look(o["entity"].asString, gear)
+        }
+    }
+
+    private fun item(o: com.google.gson.JsonObject): ItemStack {
+        val item = net.minecraft.core.registries.BuiltInRegistries.ITEM.getValue(net.minecraft.resources.Identifier.parse(o["id"].asString))
+        val stack = ItemStack(item)
+        o["color"]?.let { stack.set(DataComponents.DYED_COLOR, DyedItemColor(it.asInt)) }
+        o["texture"]?.let { stack.set(DataComponents.PROFILE, Room.profile(it.asString)) }
+        if (o["glint"]?.asBoolean == true) stack.set(DataComponents.ENCHANTMENT_GLINT_OVERRIDE, true)
+        return stack
+    }
+
+    /** The entity to spawn for this mob, or null to keep the default. */
+    fun carrier(name: String): EntityType<*>? {
+        val look = looks[name.lowercase()] ?: return null
+        if (look.entity == "minecraft:player") {
+            val ranged = look.equipment[EquipmentSlot.MAINHAND]?.`is`(Items.BOW) == true
+            return if (ranged) EntityType.SKELETON else EntityType.ZOMBIE
+        }
+        return net.minecraft.core.registries.BuiltInRegistries.ENTITY_TYPE.getValue(net.minecraft.resources.Identifier.parse(look.entity))
+    }
+
+    /** Replaces the mob's gear with its recorded Hypixel gear. Slots Hypixel leaves empty are cleared. */
+    fun apply(mob: Mob, name: String) {
+        val look = looks[name.lowercase()] ?: return
+        for (slot in SLOTS.values) {
+            val stack = look.equipment[slot]
+            // Keep the anti-burn helmet on bare-headed undead.
+            if (stack == null && slot == EquipmentSlot.HEAD) continue
+            mob.setItemSlot(slot, stack?.copy() ?: ItemStack.EMPTY)
+        }
     }
 }
 
@@ -155,6 +249,7 @@ enum class MobKind(
     ZOMBIE_SOLDIER(EntityType.ZOMBIE, "Zombie Soldier", Items.IRON_SWORD, 2_000_000.0, 5.0, IRON),
     ZOMBIE_KNIGHT(EntityType.ZOMBIE, "Zombie Knight", Items.GOLDEN_SWORD, 3_000_000.0, 6.0, GOLD),
     ZOMBIE_COMMANDER(EntityType.ZOMBIE, "Zombie Commander", Items.DIAMOND_SWORD, 4_000_000.0, 7.0, DIAMOND),
+    ZOMBIE_LORD(EntityType.ZOMBIE, "Zombie Lord", Items.DIAMOND_SWORD, 5_000_000.0, 8.0, leather(0x9B01C1)),
     TANK_ZOMBIE(EntityType.ZOMBIE, "Tank Zombie", null, 5_000_000.0, 6.0, leather(0x7F3300), speed = 0.18),
     SUPER_TANK_ZOMBIE(EntityType.ZOMBIE, "Super Tank Zombie", null, 8_000_000.0, 8.0, NETHERITE, speed = 0.18),
 
@@ -162,6 +257,7 @@ enum class MobKind(
     SKELETON_GRUNT(EntityType.SKELETON, "Skeleton Grunt", Items.BOW, 1_000_000.0, 3.0),
     SKELETON_SOLDIER(EntityType.SKELETON, "Skeleton Soldier", Items.BOW, 1_500_000.0, 4.0, CHAIN),
     SKELETON_MASTER(EntityType.SKELETON, "Skeleton Master", Items.BOW, 4_000_000.0, 6.0, leather(0xFF6B0B)),
+    SKELETON_LORD(EntityType.SKELETON, "Skeleton Lord", Items.BOW, 5_000_000.0, 7.0, leather(0x268105)),
     SKELETOR(EntityType.SKELETON, "Skeletor", Items.BOW, 3_000_000.0, 6.0, leather(0x5B5B5B)),
     SNIPER(EntityType.SKELETON, "Sniper", Items.BOW, 2_000_000.0, 7.0, leather(0x2F5E2F)),
     SUPER_ARCHER(EntityType.SKELETON, "Super Archer", Items.BOW, 3_500_000.0, 7.0, leather(0xB02E26)),
@@ -211,6 +307,8 @@ enum class MobKind(
             REVOKER, PSYCHO, REAPER, CANNIBAL, MUTE, OOZE, PUTRID, FREAK, LEECH, TEAR, PARASITE, FLAMER, SKULL,
             MR_DEAD, VADER, FROST, WALKER, WANDERING_SOUL, BONZO, SCARF, LIVID, SPIRIT_BEAR,
         )
+
+        fun byName(name: String) = entries.firstOrNull { it.displayName.equals(name, true) }
     }
 }
 
@@ -220,6 +318,7 @@ enum class MobKind(
  */
 class MobRoom(room: Room, private val extraMobs: Int = 0) : MobTrackingRoom(room) {
     override fun onDiscover() {
+        if (spawnRecorded()) return
         val r = dungeon.random
         val packs = room.cells.size + r.nextInt(2) + if (extraMobs > 0) 1 else 0
         // The Deathmite room is full of Deathmites instead of the usual mobs.
@@ -232,6 +331,56 @@ class MobRoom(room: Room, private val extraMobs: Int = 0) : MobTrackingRoom(room
             spots.forEachIndexed { i, pos -> spawn(kind, pos, starred = i < starred) }
         }
         dungeonsim.DungeonSim.LOGGER.info("[mobs] {} spawned {} starred mobs", room.name, mobs.size)
+    }
+
+    /** Spawns the mobs recorded in real Hypixel runs for this room (see [MobSpawnData]). False if there are none. */
+    private fun spawnRecorded(): Boolean {
+        val spawns = MobSpawnData.forRoom(room.name, dungeon.random)
+        if (spawns.isEmpty()) return false
+        for (s in spawns) {
+            val pos = recordedPos(s)
+            // On later floors Hypixel also puts minibosses in ordinary rooms.
+            val boss = Miniboss.byName(s.mob)
+            if (boss != null) { spawnBoss(boss, pos, recordedYaw(s)); continue }
+            val kind = MobKind.byName(s.mob) ?: continue
+            spawn(kind, pos, starred = s.starred, yaw = recordedYaw(s))
+        }
+        dungeonsim.DungeonSim.LOGGER.info("[mobs] {} spawned {} recorded mobs ({} starred)", room.name, spawns.size, mobs.size)
+        return true
+    }
+}
+
+/**
+ * Mob spawn points per room, extracted from recorded Hypixel runs (Examples/Data): each mob's first-seen position,
+ * converted to room-data coordinates, with its name and star from the armor stand above it.
+ */
+object MobSpawnData {
+    /** [yaw] is room-relative (unrotated). */
+    class Spawn(val x: Int, val y: Int, val z: Int, val mob: String, val starred: Boolean, val yaw: Float?)
+
+    /** Room -> one spawn set per recorded run. Hypixel rolls a room's mobs fresh every run, so sets are never merged. */
+    private val byRoom: Map<String, List<List<Spawn>>> by lazy {
+        val path = net.fabricmc.loader.api.FabricLoader.getInstance().getModContainer(dungeonsim.DungeonSim.MOD_ID).orElseThrow()
+            .findPath("data/dungeonsim/mob_spawns.json").orElse(null) ?: return@lazy emptyMap()
+        val json = com.google.gson.JsonParser.parseString(java.nio.file.Files.readString(path)).asJsonObject
+        json.entrySet().filter { it.value.isJsonArray }.associate { (name, sets) ->
+            name.lowercase() to sets.asJsonArray.map { set ->
+                set.asJsonArray.map { e ->
+                    val o = e.asJsonObject
+                    Spawn(o["x"].asInt, o["y"].asInt, o["z"].asInt, o["mob"].asString, o["starred"].asBoolean, o["yaw"]?.asFloat)
+                }
+            }
+        }
+    }
+
+    /**
+     * One recorded run's mobs for this room. Sets much smaller than the biggest come from runs where the recording
+     * only caught part of the room (teammates got there first), so only near-complete sets are picked.
+     */
+    fun forRoom(name: String, random: kotlin.random.Random): List<Spawn> {
+        val sets = byRoom[name.lowercase()].orEmpty()
+        val biggest = sets.maxOfOrNull { it.size } ?: return emptyList()
+        return sets.filter { it.size >= biggest * 0.6 }.random(random)
     }
 }
 
@@ -248,27 +397,24 @@ enum class Miniboss(val type: EntityType<*>, val displayName: String, val weapon
     companion object {
         /** Bosses a yellow room can roll when the room itself doesn't decide. */
         val RANDOM = listOf(LOST_ADVENTURER, ANGRY_ARCHAEOLOGIST, FROZEN_ADVENTURER)
+
+        fun byName(name: String) = entries.firstOrNull { it.displayName.equals(name, true) }
     }
 }
 
+/** Only the miniboss is starred; any recorded room mobs around it are just in the way. */
 class MinibossRoom(room: Room, private val forced: Miniboss? = null) : MobTrackingRoom(room) {
     override fun onDiscover() {
-        val center = room.centerOf(room.cells.first())
-        val pos = room.findFloor(dungeon.level, center.x, center.z) ?: room.floorSpots(dungeon.level, 1, dungeon.random).firstOrNull() ?: run {
-            dungeon.complete(room); return
-        }
+        val recorded = MobSpawnData.forRoom(room.name, dungeon.random)
+        val bossSpot = recorded.firstOrNull { Miniboss.byName(it.mob) != null }
+        for (s in recorded) if (s !== bossSpot) MobKind.byName(s.mob)?.let { spawn(it, recordedPos(s), starred = false, yaw = recordedYaw(s)) }
+
+        val pos = bossSpot?.let(::recordedPos) ?: run {
+            val center = room.centerOf(room.cells.first())
+            room.findFloor(dungeon.level, center.x, center.z) ?: room.floorSpots(dungeon.level, 1, dungeon.random).firstOrNull()
+        } ?: run { dungeon.complete(room); return }
         val boss = forced ?: if (room.name.equals("Shadow Assassin", true)) Miniboss.SHADOW_ASSASSIN else Miniboss.RANDOM.random(dungeon.random)
-        val mob = boss.type.create(dungeon.level, EntitySpawnReason.MOB_SUMMONED) as? Mob ?: return
-        mob.snapTo(pos.x + 0.5, pos.y.toDouble(), pos.z + 0.5, 0f, 0f)
-        mob.setPersistenceRequired()
-        mob.addTag(Dungeon.ENTITY_TAG)
-        mob.getAttribute(Attributes.ATTACK_DAMAGE)?.baseValue = boss.attack
-        mob.setItemSlot(EquipmentSlot.MAINHAND, ItemStack(boss.weapon))
-        boss.gear.forEach { (slot, stack) -> mob.setItemSlot(slot, stack.copy()) }
-        EquipmentSlot.entries.forEach { mob.setDropChance(it, 0f) }
-        dungeon.level.addFreshEntity(mob)
-        dungeonsim.dungeon.MobHealth.register(mob, boss.displayName, boss.health)
-        mobs += mob
+        spawnBoss(boss, pos, bossSpot?.let(::recordedYaw))
     }
 }
 

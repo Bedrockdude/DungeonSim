@@ -10,8 +10,7 @@ import net.minecraft.world.level.block.Blocks
 /**
  * The portal that appears in the Blood room after The Watcher is defeated.
  *
- * The boss fight isn't implemented yet. Hook it up in [onEnter]: that's the only place
- * that needs to change to send players to a boss arena.
+ * Stepping in starts the boss fight ([dungeonsim.boss.BossFight]) from its first phase.
  */
 object BossPortal {
     private var portal: Pair<Dungeon, BlockPos>? = null
@@ -44,10 +43,12 @@ object BossPortal {
         }
     }
 
-    /** Boss fight entry point. Currently does nothing but tell the player. */
+    /** Boss fight entry point: the first player through starts the fight and takes everyone along. */
     fun onEnter(dungeon: Dungeon, player: ServerPlayer) {
-        if (notified.add(player.uuid)) {
-            player.sendSystemMessage(Component.literal("§5The portal hums... §7(the boss fight isn't implemented yet)"))
+        if (!notified.add(player.uuid) || dungeonsim.boss.BossFight.active) return
+        if (dungeonsim.boss.BossFight.enter(dungeon, dungeon.players())) {
+            val first = dungeonsim.boss.BossFight.PHASES.first().first.uppercase()
+            dungeon.broadcast("§5${player.name.string} entered the boss room. §7(The fight starts at $first: earlier phases aren't made yet.)")
         }
     }
 

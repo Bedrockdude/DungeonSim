@@ -1,0 +1,473 @@
+{
+ "Skeleton Master": {
+  "entity": "minecraft:skeleton",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:bow"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 16739083
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 16739083
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 16739083
+   },
+   "head": {
+    "id": "minecraft:leather_helmet",
+    "color": 16739083
+   }
+  },
+  "seen": 296,
+  "variants": 2
+ },
+ "Zombie Soldier": {
+  "entity": "minecraft:zombie",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:iron_sword"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 13664000
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 13664000
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 13664000
+   },
+   "head": {
+    "id": "minecraft:leather_helmet",
+    "color": 13664000
+   }
+  },
+  "seen": 524,
+  "variants": 6
+ },
+ "Super Tank Zombie": {
+  "entity": "minecraft:zombie",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:stone_sword"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 15132390
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 5923940
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 5923940
+   },
+   "head": {
+    "id": "minecraft:leather_helmet",
+    "color": 15132390
+   }
+  },
+  "seen": 230,
+  "variants": 4
+ },
+ "Withermancer": {
+  "entity": "minecraft:wither_skeleton",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:stone_sword"
+   }
+  },
+  "seen": 167,
+  "variants": 1
+ },
+ "Crypt Dreadlord": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:iron_sword"
+   }
+  },
+  "seen": 333,
+  "variants": 4
+ },
+ "Crypt Lurker": {
+  "entity": "minecraft:zombie",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:bone"
+   }
+  },
+  "seen": 480,
+  "variants": 4
+ },
+ "Zombie Commander": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:fishing_rod"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 13963824
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 13963824
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 13963824
+   },
+   "head": {
+    "id": "minecraft:leather_helmet",
+    "color": 13963824
+   }
+  },
+  "seen": 60,
+  "variants": 2
+ },
+ "Skeleton Soldier": {
+  "entity": "minecraft:skeleton",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:bow"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 16759819
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 16759819
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 16759819
+   },
+   "head": {
+    "id": "minecraft:leather_helmet",
+    "color": 16759819
+   }
+  },
+  "seen": 427,
+  "variants": 4
+ },
+ "Zombie Knight": {
+  "entity": "minecraft:zombie",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "feet": {
+    "id": "minecraft:golden_boots"
+   },
+   "legs": {
+    "id": "minecraft:golden_leggings"
+   },
+   "chest": {
+    "id": "minecraft:golden_chestplate"
+   },
+   "head": {
+    "id": "minecraft:golden_helmet"
+   }
+  },
+  "seen": 153,
+  "variants": 1
+ },
+ "Sniper": {
+  "entity": "minecraft:skeleton",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:bow"
+   },
+   "head": {
+    "id": "minecraft:player_head",
+    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTcyMDA0MzE5NzA4NSwKICAicHJvZmlsZUlkIiA6ICI5ODY5ZmUyY2FjMjA0YmJmYjc1Y2Y1Mjk2ZTY0MDQ5MiIsCiAgInByb2ZpbGVOYW1lIiA6ICJIZW5yaXF1ZTkzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2IxOGMwNzFmMDgwZGJhNTBhNjJhNjI2M2ZmNzI0ZWRjMTU3Y2U0ZmI0ODgzY2NlZmYyNDkxZDViYmRlODMwYzEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+   }
+  },
+  "seen": 18,
+  "variants": 1
+ },
+ "Super Archer": {
+  "entity": "minecraft:skeleton",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:bow"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 11403055
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 11403055
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 11403055
+   },
+   "head": {
+    "id": "minecraft:leather_helmet",
+    "color": 11403055
+   }
+  },
+  "seen": 124,
+  "variants": 2
+ },
+ "Angry Archaeologist": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:potion"
+   },
+   "feet": {
+    "id": "minecraft:diamond_boots",
+    "glint": true
+   },
+   "legs": {
+    "id": "minecraft:diamond_leggings",
+    "glint": true
+   },
+   "chest": {
+    "id": "minecraft:diamond_chestplate",
+    "glint": true
+   },
+   "head": {
+    "id": "minecraft:diamond_helmet",
+    "glint": true
+   }
+  },
+  "seen": 4,
+  "variants": 2
+ },
+ "Fels": {
+  "entity": "minecraft:enderman",
+  "baby": false,
+  "invisible": false,
+  "equipment": {},
+  "seen": 193,
+  "variants": 1
+ },
+ "Crypt Souleater": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:bow"
+   }
+  },
+  "seen": 252,
+  "variants": 2
+ },
+ "Lonely Spider": {
+  "entity": "minecraft:spider",
+  "baby": false,
+  "invisible": false,
+  "equipment": {},
+  "seen": 186,
+  "variants": 11
+ },
+ "Lost Adventurer": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:diamond_sword",
+    "glint": true
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 11670243,
+    "glint": true
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 11670243,
+    "glint": true
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 11670243,
+    "glint": true
+   },
+   "head": {
+    "id": "minecraft:player_head",
+    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY4OTY4Mzg3ODc0OCwKICAicHJvZmlsZUlkIiA6ICJmNzk3Zjg5ZGVkMjM0YTE4YjAxOGQ2ZmZhMDQ2MGJmMiIsCiAgInByb2ZpbGVOYW1lIiA6ICJBbHBhY2FMZWU2MjEiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNjA1ZmM0ZTJiNjhjNDUwNTlhZmVmMzk5OWU5YTk1YWEzZDg5NDM1OTdhNzg5NGU1NjkzOTdkNmNmNWQxNjcyYSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+   }
+  },
+  "seen": 15,
+  "variants": 7
+ },
+ "Zombie Lord": {
+  "entity": "minecraft:zombie",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:diamond_sword"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 10158529
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 10158529
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 10158529
+   },
+   "head": {
+    "id": "minecraft:golden_helmet"
+   }
+  },
+  "seen": 12,
+  "variants": 2
+ },
+ "Skeleton Lord": {
+  "entity": "minecraft:skeleton",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:bow"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 2523397
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 2523397
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 2523397
+   },
+   "head": {
+    "id": "minecraft:golden_helmet"
+   }
+  },
+  "seen": 16,
+  "variants": 2
+ },
+ "Deathmite": {
+  "entity": "minecraft:silverfish",
+  "baby": false,
+  "invisible": false,
+  "equipment": {},
+  "seen": 35,
+  "variants": 1
+ },
+ "Frozen Adventurer": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:stick",
+    "glint": true
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 10541807,
+    "glint": true
+   },
+   "legs": {
+    "id": "minecraft:leather_leggings",
+    "color": 10541807,
+    "glint": true
+   },
+   "chest": {
+    "id": "minecraft:leather_chestplate",
+    "color": 10541807,
+    "glint": true
+   },
+   "head": {
+    "id": "minecraft:player_head",
+    "texture": "ewogICJ0aW1lc3RhbXAiIDogMTY2MTA4NTAzNTkyNywKICAicHJvZmlsZUlkIiA6ICJjMTNkYzkxZjg1YjA0ZWM4OGU2NDk5YzdjZDc4Zjk3MSIsCiAgInByb2ZpbGVOYW1lIiA6ICJjYXNzdGhlY3J5cHRpZCIsCiAgInNpZ25hdHVyZVJlcXVpcmVkIiA6IHRydWUsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS83MDMxMGI1NWVlZDk1OGZlZThmZmFhZjcxODQ2NzE2N2RlYjFhN2M5MDQ2ZDY3YjI1ODg3YjU5NjkyNTYzNmJiIgogICAgfQogIH0KfQ=="
+   }
+  },
+  "seen": 6,
+  "variants": 3
+ },
+ "Cellar Spider": {
+  "entity": "minecraft:cave_spider",
+  "baby": false,
+  "invisible": false,
+  "equipment": {},
+  "seen": 4,
+  "variants": 1
+ },
+ "Shadow Assassin": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:iron_sword"
+   },
+   "feet": {
+    "id": "minecraft:leather_boots",
+    "color": 6029470
+   }
+  },
+  "seen": 4,
+  "variants": 2
+ },
+ "King Midas": {
+  "entity": "minecraft:player",
+  "baby": false,
+  "invisible": false,
+  "equipment": {
+   "mainhand": {
+    "id": "minecraft:golden_sword"
+   },
+   "feet": {
+    "id": "minecraft:golden_boots"
+   },
+   "legs": {
+    "id": "minecraft:golden_leggings"
+   },
+   "chest": {
+    "id": "minecraft:golden_chestplate"
+   },
+   "head": {
+    "id": "minecraft:golden_helmet"
+   }
+  },
+  "seen": 1,
+  "variants": 1
+ }
+}

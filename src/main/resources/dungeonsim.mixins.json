@@ -7,9 +7,16 @@
     "FluidFreezeMixin",
     "MapDataAccessor",
     "ServerBrandMixin",
-    "FireFreezeMixin"
+    "FireFreezeMixin",
+    "IceMeltMixin",
+    "EndPortalMixin",
+    "LivingEntityAccessor",
+    "EnderDragonMixin"
   ],
-  "client": [],
+  "client": [
+    "KeyMappingAccessor",
+    "MouseHandlerReplayMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }

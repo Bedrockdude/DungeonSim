@@ -1,6 +1,6 @@
 package dungeonsim.dungeon
 
-import dungeonsim.items.DungeonItem
+import dungeonsim.stats.PlayerStats
 import net.minecraft.network.chat.Component
 import net.minecraft.server.level.ServerPlayer
 import net.minecraft.world.damagesource.DamageSource
@@ -16,33 +16,33 @@ import java.util.UUID
  * Hypixel-scale health for dungeon mobs. Vanilla health is just a carrier: every hit is
  * translated into SkyBlock damage numbers and applied to a separate health pool shown in the name tag.
  *
- * Values are approximations of Floor 7 numbers; tweak [DAMAGE] / mob health to taste.
+ * Mob health is an approximation of Floor 7 numbers; player damage comes from [PlayerStats].
  */
 object MobHealth {
-    private class Pool(val entity: LivingEntity, val name: String, val max: Double, var current: Double, val starred: Boolean, val tag: ArmorStand?)
+    private class Pool(
+        val entity: LivingEntity, val name: String, val max: Double, var current: Double, val starred: Boolean, val tag: ArmorStand?,
+        val onDamage: ((Double) -> Unit)?, val onKill: ((ServerPlayer?) -> Unit)?,
+    )
 
     private val pools = HashMap<UUID, Pool>()
     private val killing = HashSet<UUID>()
-
-    /** SkyBlock damage dealt per hit, by source. */
-    object DAMAGE {
-        const val HYPERION_MELEE = 1_200_000.0
-        const val IMPLOSION = 2_500_000.0
-        const val TERMINATOR_ARROW = 900_000.0
-        const val SALVATION = 3_000_000.0
-        const val SPIRIT_BAT = 1_500_000.0
-        const val OTHER_MELEE = 150_000.0
-    }
 
     /**
      * Like Hypixel, the mob itself is unnamed and its name sits on an invisible marker armor stand just above it.
      * Starred mobs get a "✯" prefix; SkyBlock mods find starred mobs by looking for that armor stand.
      */
-    fun register(entity: LivingEntity, name: String, health: Double, starred: Boolean = true) {
+    /**
+     * [nameTag] false leaves the mob without a name tag (bosses show their health elsewhere). [onDamage] gets the health
+     * left after every hit; [onKill], if given, replaces the instant kill so the owner can run its own death.
+     */
+    fun register(
+        entity: LivingEntity, name: String, health: Double, starred: Boolean = true, nameTag: Boolean = true,
+        onDamage: ((Double) -> Unit)? = null, onKill: ((ServerPlayer?) -> Unit)? = null,
+    ) {
         entity.customName = null
         entity.isCustomNameVisible = false
         val level = entity.level() as ServerLevel
-        val tag = EntityType.ARMOR_STAND.create(level, EntitySpawnReason.TRIGGERED)?.also {
+        val tag = if (!nameTag) null else EntityType.ARMOR_STAND.create(level, EntitySpawnReason.TRIGGERED)?.also {
             it.isInvisible = true
             it.isNoGravity = true
             it.isInvulnerable = true
@@ -52,7 +52,7 @@ object MobHealth {
             it.snapTo(entity.x, entity.y + entity.bbHeight, entity.z, 0f, 0f)
             level.addFreshEntity(it)
         }
-        pools[entity.uuid] = Pool(entity, name, health, health, starred, tag)
+        pools[entity.uuid] = Pool(entity, name, health, health, starred, tag, onDamage, onKill)
         updateName(entity)
     }
 
@@ -60,6 +60,10 @@ object MobHealth {
 
     /** Keeps name tags above their mobs and cleans up tags of mobs that died some other way. */
     fun tick() {
+        if (indicators.isNotEmpty()) {
+            val now = indicators[0].first.level().gameTime
+            indicators.removeIf { (stand, t) -> (t <= now).also { gone -> if (gone) stand.discard() } }
+        }
         val it = pools.values.iterator()
         while (it.hasNext()) {
             val p = it.next()
@@ -76,6 +80,11 @@ object MobHealth {
 
     fun isTracked(entity: LivingEntity) = entity.uuid in pools
 
+    /** Stops tracking a mob without killing it (its owner removes it). */
+    fun forget(entity: LivingEntity) {
+        pools.remove(entity.uuid)?.tag?.discard()
+    }
+
     fun format(v: Double): String = when {
         v >= 1_000_000 -> "%.1fM".format(v / 1_000_000).replace(".0M", "M")
         v >= 1_000 -> "%.0fk".format(v / 1_000)
@@ -88,14 +97,42 @@ object MobHealth {
         p.tag?.customName = Component.literal("$star§c${p.name} §a${format(p.current)}§c❤")
     }
 
+    /** Floating damage numbers and when they go away. */
+    private val indicators = mutableListOf<Pair<ArmorStand, Long>>()
+
+    private fun showDamage(entity: LivingEntity, amount: Double, crit: Boolean, dungeon: Dungeon) {
+        val level = dungeon.level
+        val stand = EntityType.ARMOR_STAND.create(level, EntitySpawnReason.TRIGGERED) ?: return
+        stand.isInvisible = true
+        stand.isNoGravity = true
+        stand.isInvulnerable = true
+        stand.isCustomNameVisible = true
+        stand.entityData.set(ArmorStand.DATA_CLIENT_FLAGS, ArmorStand.CLIENT_FLAG_MARKER.toByte())
+        stand.addTag(Dungeon.ENTITY_TAG)
+        val r = dungeon.random
+        stand.snapTo(entity.x + r.nextDouble(-0.6, 0.6), entity.y + entity.bbHeight * 0.6 + r.nextDouble(0.0, 0.6), entity.z + r.nextDouble(-0.6, 0.6), 0f, 0f)
+        val n = "%,.0f".format(amount)
+        // Hypixel shows crits as "✧123,456✧" cycling white/yellow/gold/red, normal hits in grey.
+        val text = if (crit) {
+            val colors = listOf("§f", "§e", "§6", "§c")
+            "§f✧" + n.mapIndexed { i, c -> colors[i % colors.size] + c }.joinToString("") + "§c✧"
+        } else "§7$n"
+        stand.customName = dungeonsim.dungeon.LegacyText.of(text)
+        level.addFreshEntity(stand)
+        indicators += stand to level.gameTime + 20
+    }
+
     /** Deals SkyBlock damage. Returns true if the mob died. */
-    fun damage(entity: LivingEntity, amount: Double, attacker: ServerPlayer?, dungeon: Dungeon): Boolean {
+    fun damage(entity: LivingEntity, amount: Double, attacker: ServerPlayer?, dungeon: Dungeon, crit: Boolean = false): Boolean {
         val p = pools[entity.uuid] ?: return false
         if (!entity.isAlive) return false
+        showDamage(entity, amount, crit, dungeon)
         p.current -= amount
         dungeon.level.sendParticles(net.minecraft.core.particles.ParticleTypes.CRIT, entity.x, entity.y + entity.bbHeight / 2, entity.z, 6, 0.3, 0.3, 0.3, 0.1)
+        p.onDamage?.invoke(maxOf(p.current, 0.0))
         if (p.current <= 0) {
             pools.remove(entity.uuid)?.tag?.discard()
+            p.onKill?.let { it(attacker); return true }
             killing += entity.uuid
             entity.kill(dungeon.level)
             killing -= entity.uuid
@@ -116,17 +153,21 @@ object MobHealth {
         if (entity.uuid !in pools) return true
         val attacker = source.entity as? ServerPlayer
         val direct = source.directEntity
-        val amount = when {
-            direct is AbstractArrow && direct.entityTags().contains(TERMINATOR_ARROW_TAG) -> DAMAGE.TERMINATOR_ARROW
-            direct is AbstractArrow -> DAMAGE.OTHER_MELEE
-            attacker != null && DungeonItem.of(attacker.mainHandItem) == DungeonItem.HYPERION -> DAMAGE.HYPERION_MELEE
-            attacker != null -> DAMAGE.OTHER_MELEE
-            else -> 0.0 // fire, fall, other mobs etc. do nothing
+        // Fire, fall, other mobs etc. do nothing; players deal SkyBlock damage from their stats.
+        if (attacker == null) return false
+        if (direct is AbstractArrow) {
+            dungeonsim.items.DungeonItems.onTerminatorHit(attacker)
+            val hit = dungeonsim.items.DungeonItems.modifyHit(attacker, entity, PlayerStats.weaponHit(attacker))
+            damage(entity, hit.amount, attacker, dungeon, hit.crit)
+            dungeonsim.items.DungeonItems.onArrowHit(direct, entity, hit, dungeon)
+            direct.discard()
+            return false
         }
-        if (amount > 0) {
-            if (direct is AbstractArrow && attacker != null) dungeonsim.items.DungeonItems.onTerminatorHit(attacker)
-            damage(entity, amount, attacker, dungeon)
-            direct?.let { if (it is AbstractArrow) it.discard() }
+        val hit = dungeonsim.items.DungeonItems.modifyHit(attacker, entity, PlayerStats.weaponHit(attacker))
+        if (damage(entity, hit.amount, attacker, dungeon, hit.crit)) return false
+        // Ferocity: extra swipes of the same hit.
+        repeat(PlayerStats.ferocityHits(attacker)) {
+            if (entity.isAlive) damage(entity, hit.amount, attacker, dungeon, hit.crit)
         }
         return false
     }
@@ -134,6 +175,8 @@ object MobHealth {
     fun reset() {
         pools.values.forEach { it.tag?.discard() }
         pools.clear(); killing.clear()
+        indicators.forEach { it.first.discard() }
+        indicators.clear()
     }
 
     const val TERMINATOR_ARROW_TAG = "ds_term_arrow"

@@ -31,6 +31,9 @@ object DungeonSimClient : ClientModInitializer {
 
     override fun onInitializeClient() {
         DevAutoTest.register()
+        DevBench.register()
+        RouteStudio.register()
+        dungeonsim.replay.RouteCommands.register()
         ScreenEvents.AFTER_INIT.register { client, screen, width, height ->
             if (screen is TitleScreen) addTitleButton(client, screen, height)
         }
@@ -84,6 +87,8 @@ object DungeonSimClient : ClientModInitializer {
     /** Creates (or recreates) the void "Dungeon Sim" world and loads into it with [layout]. */
     fun play(client: Minecraft, layout: DungeonLayout, parent: Screen) {
         DungeonSim.pendingLayout = layout.serialize()
+        // Boss practice is a way of playing a layout, not part of it: "last played" stays a normal dungeon.
+        runCatching { SavedLayouts.save(SavedLayouts.LAST_PLAYED, layout.copy().also { it.boss = null }) }.onFailure { DungeonSim.LOGGER.warn("Could not save last played layout", it) }
         val source = client.levelSource
         // Delete every previous dungeon world. If one can't be deleted (still locked), never reuse its folder:
         // building on top of old region files is what made worlds overlap.

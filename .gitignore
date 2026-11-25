@@ -6,6 +6,7 @@ build/
 /run
 /run/
 /run-test/
+/run-bench/
 /run/
 
 ### IntelliJ IDEA ###
@@ -24,7 +25,7 @@ build/
 .apt_generated
 .classpath
 .factorypath
-.project
+.project  
 .settings
 .springBeans
 .sts4-cache
@@ -46,5 +47,6 @@ bin/
 .DS_Store
 /run/
 /run-test/
+/run-bench/
 /run/
 /Examples/

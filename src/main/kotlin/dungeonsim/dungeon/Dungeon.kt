@@ -1,5 +1,6 @@
 package dungeonsim.dungeon
 
+import dungeonsim.SimOptions
 import dungeonsim.data.RoomRegistry
 import dungeonsim.data.RoomType
 import dungeonsim.dungeon.rooms.RoomBehaviours
@@ -145,7 +146,8 @@ class Dungeon(val level: ServerLevel, val layout: DungeonLayout, val random: Ran
     private fun clearArea() {
         val air = net.minecraft.world.level.block.Blocks.AIR.defaultBlockState()
         val pos = BlockPos.MutableBlockPos()
-        for (x in ORIGIN_X - 8 until ORIGIN_X + GRID * 32 + 8) for (z in ORIGIN_Z - 8 until ORIGIN_Z + GRID * 32 + 8) {
+        // Stops at the grid's far edge (x/z -9): the boss arena's shell starts right after it, at -8.
+        for (x in ORIGIN_X - 8 until ORIGIN_X + GRID * 32) for (z in ORIGIN_Z - 8 until ORIGIN_Z + GRID * 32) {
             val chunk = level.getChunk(x shr 4, z shr 4)
             for (y in level.minY until 256) {
                 pos.set(x, y, z)
@@ -178,16 +180,28 @@ class Dungeon(val level: ServerLevel, val layout: DungeonLayout, val random: Ran
         player.setGameMode(GameType.SURVIVAL)
         player.inventory.clearContent()
         DungeonItems.giveLoadout(player, state != DungeonState.NOT_STARTED, this)
-        player.getAttribute(Attributes.MOVEMENT_SPEED)?.baseValue = 0.5
-        player.getAttribute(Attributes.MAX_HEALTH)?.baseValue = 40.0
-        player.health = player.maxHealth
-        if (layout.autoStart && state == DungeonState.NOT_STARTED) schedule(40) { if (state == DungeonState.NOT_STARTED) ready(player) }
+        // Health, mana, speed etc. come from the stats profile (config/dungeonsim/stats.json).
+        dungeonsim.stats.PlayerStats.reset(player)
+        if (layout.boss == null && layout.autoStart && state == DungeonState.NOT_STARTED) schedule(40) { if (state == DungeonState.NOT_STARTED) ready(player) }
         player.foodData.foodLevel = 20
         player.sendSystemMessage(Component.literal("Welcome to Dungeon Sim! Talk to ").withStyle(ChatFormatting.GRAY)
             .append(Component.literal("Mort").withStyle(ChatFormatting.GOLD))
             .append(Component.literal(" to start the run.").withStyle(ChatFormatting.GRAY)))
         sidebar.show(player)
         tabList.reset(player)
+        // Boss practice: straight into that phase of the boss fight (a fight already under way just takes the player in).
+        layout.boss?.let { spec ->
+            val phase = spec.substringBefore(':')
+            if (dungeonsim.boss.BossFight.current?.id == phase) dungeonsim.boss.BossFight.onRespawn(player)
+            else dungeonsim.boss.BossFight.start(this, phase, listOf(player), spec.substringAfter(':', "").ifEmpty { null })
+        }
+        layout.studio?.let { name -> rooms.firstOrNull { it.name == name } }?.let { room ->
+            // Route Studio: straight into the room being worked on.
+            val c = room.centerOf(room.cells.first())
+            val floor = room.findFloor(level, c.x, c.z) ?: c
+            player.teleportTo(level, floor.x + 0.5, floor.y.toDouble(), floor.z + 0.5, emptySet(), player.yRot, 0f, true)
+            player.sendSystemMessage(LegacyText.of("§bRoute Studio: §f${room.name}§7. Every door is open. §f/studio next§7, §f/studio prev§7 or §f/studio <room>§7 to move on; §f/cgc dr§7 to make routes."))
+        }
     }
 
     fun ready(player: ServerPlayer) {
@@ -218,7 +232,6 @@ class Dungeon(val level: ServerLevel, val layout: DungeonLayout, val random: Ran
         if (room.status != RoomStatus.UNDISCOVERED) return
         room.status = RoomStatus.DISCOVERED
         room.behaviour.onDiscover()
-        SecretData.onDiscover(room)
         map.drawRoom(room)
     }
 
@@ -239,6 +252,11 @@ class Dungeon(val level: ServerLevel, val layout: DungeonLayout, val random: Ran
                 val what = if (door.type == DoorType.BLOOD) "§cBlood Key" else "§8Wither Key"
                 player.sendSystemMessage(Component.literal("§cYou do not have the key for this door! You need a $what§c."))
                 level.playSound(null, pos, SoundEvents.VILLAGER_NO, SoundSource.PLAYERS, 1f, 1f)
+                return true
+            }
+            if (SimOptions.doorTest && door.type != DoorType.NORMAL && ++door.testClicks < Door.TEST_CLICKS) {
+                player.sendSystemMessage(Component.literal("§eDoor Test: §f${door.testClicks}/${Door.TEST_CLICKS}"))
+                level.playSound(null, pos, SoundEvents.WOODEN_DOOR_CLOSE, SoundSource.PLAYERS, 1f, 1f)
                 return true
             }
             door.open(this)
@@ -325,9 +343,11 @@ class Dungeon(val level: ServerLevel, val layout: DungeonLayout, val random: Ran
             }
         }
         MobHealth.tick()
+        dungeonsim.stats.PlayerStats.tick(this)
         if (state == DungeonState.STARTED || state == DungeonState.BLOOD_DONE) FallingFloors.tick(this)
         keys.tick()
         BossPortal.tick(this)
+        dungeonsim.boss.BossFight.tick(this)
         DungeonItems.tick(this)
         if (ticks % 10 == 0) sidebar.update()
         if (ticks % 20 == 0) tabList.update()

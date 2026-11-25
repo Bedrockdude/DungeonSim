@@ -1,0 +1,12552 @@
+{
+ "Admin": [
+  [
+   {
+    "x": 13,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 12,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Altar": [
+  [
+   {
+    "x": 11,
+    "y": 71,
+    "z": 45,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 71,
+    "z": 44,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 7,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 71,
+    "z": 43,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 71,
+    "z": 47,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 71,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 71,
+    "z": 49,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 5,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 9,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 35,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 5,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 37,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 21,
+    "y": 71,
+    "z": 51,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 42,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 29,
+    "y": 69,
+    "z": 41,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 29,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 47,
+    "y": 68,
+    "z": 57,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 48,
+    "y": 68,
+    "z": 53,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 48,
+    "y": 68,
+    "z": 55,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 49,
+    "y": 68,
+    "z": 53,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Andesite": [
+  [
+   {
+    "x": 7,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 12,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 27,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 13,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 16,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 18,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 13,
+    "mob": "Sniper",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ]
+ ],
+ "Atlas": [
+  [
+   {
+    "x": 15,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 19,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 47,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 66,
+    "z": 20,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 66,
+    "z": 33,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 66,
+    "z": 39,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 66,
+    "z": 23,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 66,
+    "z": 30,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 29,
+    "y": 66,
+    "z": 38,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 33,
+    "y": 66,
+    "z": 21,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 35,
+    "y": 66,
+    "z": 31,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 36,
+    "y": 66,
+    "z": 38,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 38,
+    "y": 66,
+    "z": 43,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 39,
+    "y": 66,
+    "z": 41,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 39,
+    "y": 66,
+    "z": 43,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 42,
+    "y": 66,
+    "z": 24,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 43,
+    "y": 69,
+    "z": 17,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 43,
+    "y": 66,
+    "z": 28,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 44,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 44,
+    "y": 69,
+    "z": 18,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 46,
+    "y": 69,
+    "z": 20,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 46,
+    "y": 69,
+    "z": 48,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 47,
+    "y": 69,
+    "z": 45,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 47,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Basement": [
+  [
+   {
+    "x": 4,
+    "y": 71,
+    "z": 22,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 14,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 72,
+    "z": 14,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 22,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 23,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 24,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 5,
+    "y": 71,
+    "z": 20,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 71,
+    "z": 25,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 72,
+    "z": 14,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 23,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 71,
+    "z": 19,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 21,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 5,
+    "y": 71,
+    "z": 21,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 71,
+    "z": 21,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 71,
+    "z": 22,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 14,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 71,
+    "z": 25,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 72,
+    "z": 14,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 24,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 71,
+    "z": 19,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 24,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 1,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 77.3
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 26.7
+   },
+   {
+    "x": 7,
+    "y": 71,
+    "z": 20,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 57.7
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 12,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 125.2
+   }
+  ]
+ ],
+ "Big Red Flag": [
+  [
+   {
+    "x": 2,
+    "y": 74,
+    "z": 27,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 3,
+    "y": 76,
+    "z": 14,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 3,
+    "y": 76,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 3,
+    "y": 74,
+    "z": 24,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 4,
+    "y": 74,
+    "z": 27,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 6,
+    "y": 74,
+    "z": 27,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 16,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 72,
+    "z": 5,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ],
+  [
+   {
+    "x": 2,
+    "y": 76,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 76,
+    "z": 12,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 74,
+    "z": 24,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 74,
+    "z": 26,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 74,
+    "z": 27,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 11,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 12,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 72,
+    "z": 3,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 72,
+    "z": 5,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Blue Skulls": [
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 12,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 15,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Boulder": [
+  [
+   {
+    "x": 4,
+    "y": 49,
+    "z": 20,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 49,
+    "z": 23,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 49,
+    "z": 24,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 60,
+    "z": 21,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 60,
+    "z": 23,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 60,
+    "z": 25,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 60,
+    "z": 5,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 60,
+    "z": 23,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 60,
+    "z": 2,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 60,
+    "z": 1,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 52,
+    "z": 13,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 52,
+    "z": 9,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 49.2
+   },
+   {
+    "x": 26,
+    "y": 52,
+    "z": 8,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 0,
+    "y": 79,
+    "z": 25,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 0,
+    "y": 79,
+    "z": 27,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 1,
+    "y": 81,
+    "z": 13,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 15,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 81,
+    "z": 5,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 13,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 81,
+    "z": 4,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 81,
+    "z": 6,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 16,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 81,
+    "z": 3,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 14,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 15,
+    "mob": "Frozen Adventurer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 81,
+    "z": 4,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 82,
+    "z": 27,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 25,
+    "y": 82,
+    "z": 25,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Bridges": [
+  [
+   {
+    "x": 5,
+    "y": 69,
+    "z": 14,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 64,
+    "z": 26,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 64,
+    "z": 31,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 64,
+    "z": 27,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 64,
+    "z": 27,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 45,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 64,
+    "z": 27,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 64,
+    "z": 32,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 64,
+    "z": 33,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 64,
+    "z": 31,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 13,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 64,
+    "z": 27,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 64,
+    "z": 32,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Buttons": [
+  [
+   {
+    "x": 4,
+    "y": 80,
+    "z": 7,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Cages": [
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 19,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 18,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 24,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 20,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 19,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Catwalk": [
+  [
+   {
+    "x": 15,
+    "y": 69,
+    "z": 20,
+    "mob": "Frozen Adventurer",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Chains": [
+  [
+   {
+    "x": 7,
+    "y": 69,
+    "z": 14,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 20,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 18,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 12,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 21,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 9,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 22,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ],
+  [
+   {
+    "x": 8,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 19,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 19,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 12,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 19,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 8,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 12,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 17,
+    "mob": "Sniper",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Chambers": [
+  [
+   {
+    "x": 12,
+    "y": 69,
+    "z": 38,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 36,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 53,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 54,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 47,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 44,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 50,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 38,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 36,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 36,
+    "y": 69,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 40,
+    "y": 69,
+    "z": 45,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 40,
+    "y": 69,
+    "z": 46,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 41,
+    "y": 69,
+    "z": 46,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 45,
+    "y": 69,
+    "z": 45,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 45,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 46,
+    "y": 69,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 47,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 47,
+    "y": 69,
+    "z": 50,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 49,
+    "y": 69,
+    "z": 50,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 50,
+    "y": 69,
+    "z": 47,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Cobble Wall Pillar": [
+  [
+   {
+    "x": 9,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 10,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 7,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 20,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 14,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 10,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 23,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 24,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 9,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 16,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 14,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 9,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Crypt": [
+  [
+   {
+    "x": 4,
+    "y": 69,
+    "z": 45,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 68,
+    "z": 7,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 24,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 45,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 68,
+    "z": 5,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 68,
+    "z": 7,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 49,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 21,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 21,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 24,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 40,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 10,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 20,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 29,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 36,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 42,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 52,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 68,
+    "z": 5,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 39,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 36,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 24,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 40,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 68,
+    "z": 53,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 68,
+    "z": 56,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 27,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 38,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 68,
+    "z": 7,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 68,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 38,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 68,
+    "z": 53,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Deathmite": [
+  [
+   {
+    "x": 24,
+    "y": 69,
+    "z": 5,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 112.5
+   },
+   {
+    "x": 26,
+    "y": 68,
+    "z": 5,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Default": [
+  [
+   {
+    "x": 0,
+    "y": 80,
+    "z": 15,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 1,
+    "y": 80,
+    "z": 12,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 3,
+    "y": 80,
+    "z": 11,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 5,
+    "y": 80,
+    "z": 15,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 6,
+    "y": 80,
+    "z": 12,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Dino Site": [
+  [
+   {
+    "x": 5,
+    "y": 69,
+    "z": 10,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 40,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 42,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 8,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 9,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 40,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 48,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 64,
+    "z": 21,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 64,
+    "z": 22,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 48,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 48,
+    "z": 49,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 64,
+    "z": 22,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 48,
+    "z": 52,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 48,
+    "z": 51,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 30,
+    "y": 49,
+    "z": 47,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 31,
+    "y": 84,
+    "z": 49,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 32,
+    "y": 84,
+    "z": 48,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 36,
+    "y": 69,
+    "z": 36,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 53,
+    "y": 82,
+    "z": 46,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 55,
+    "y": 82,
+    "z": 48,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 56,
+    "y": 82,
+    "z": 46,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Dip": [
+  [
+   {
+    "x": 6,
+    "y": 69,
+    "z": 4,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 25,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 22,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 68,
+    "z": 12,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 68,
+    "z": 14,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 13,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 68,
+    "z": 11,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 68,
+    "z": 12,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 13,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 9,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Doors": [
+  [
+   {
+    "x": 12,
+    "y": 69,
+    "z": 31,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 45,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 47,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 48,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 50,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 12,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 15,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 44,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 45,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 30,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Drop": [
+  [
+   {
+    "x": 14,
+    "y": 69,
+    "z": 8,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 7,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 23,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 24,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 25,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 7,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 23,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Dueces": [
+  [
+   {
+    "x": 15,
+    "y": 69,
+    "z": 18,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 25,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 22,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 23,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Duncan": [
+  [
+   {
+    "x": 9,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 22,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 19,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 24,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 14,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 21,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 23,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "End": [
+  [
+   {
+    "x": 5,
+    "y": 72,
+    "z": 8,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 72,
+    "z": 7,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 72,
+    "z": 7,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 12,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 12,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 21,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 23,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 9,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 24,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 14,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 22,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Entrance": [
+  [
+   {
+    "x": 14,
+    "y": 69,
+    "z": 24,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 22,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 19,
+    "y": 80,
+    "z": 17,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 80,
+    "z": 4,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 80,
+    "z": 3,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 6,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ],
+  [
+   {
+    "x": 11,
+    "y": 77,
+    "z": 2,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 71,
+    "z": 1,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 78,
+    "z": 2,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 74,
+    "z": 5,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 82,
+    "z": 1,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Fairy": [
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 21,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 1.4
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 26,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 327.7
+   }
+  ],
+  [
+   {
+    "x": 9,
+    "y": 81,
+    "z": 31,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Grass Ruin": [
+  [
+   {
+    "x": 3,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 81,
+    "z": 15,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 46,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 80,
+    "z": 27,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 45,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 68,
+    "z": 7,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 68,
+    "z": 8,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 81,
+    "z": 17,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 48,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 68,
+    "z": 9,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 80,
+    "z": 30,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 68,
+    "z": 11,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 55,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 86,
+    "z": 7,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 53,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 65,
+    "z": 21,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 65,
+    "z": 24,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 86,
+    "z": 4,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 89,
+    "z": 28,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 91,
+    "z": 47,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 91,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 55,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 91,
+    "z": 50,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 65,
+    "z": 39,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 65,
+    "z": 44,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 65,
+    "z": 22,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 77,
+    "z": 32,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 77,
+    "z": 17,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 72,
+    "z": 6,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 77,
+    "z": 24,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 65,
+    "z": 38,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 65,
+    "z": 41,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 89,
+    "z": 12,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 6,
+    "y": 68,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 48,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 68,
+    "z": 8,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 68,
+    "z": 9,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 43,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 44,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 54,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 52,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 65,
+    "z": 21,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 53,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 65,
+    "z": 22,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 65,
+    "z": 23,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 57,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 65,
+    "z": 21,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 65,
+    "z": 39,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 65,
+    "z": 20,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 65,
+    "z": 42,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 65,
+    "z": 41,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Hallway": [
+  [
+   {
+    "x": 15,
+    "y": 69,
+    "z": 17,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Jumping Skull": [
+  [
+   {
+    "x": 6,
+    "y": 65,
+    "z": 10,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 65,
+    "z": 13,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 65,
+    "z": 10,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 65,
+    "z": 11,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 78.8
+   },
+   {
+    "x": 15,
+    "y": 65,
+    "z": 14,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 239.1
+   }
+  ]
+ ],
+ "Knight": [
+  [
+   {
+    "x": 6,
+    "y": 69,
+    "z": 5,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Lava Ravine": [
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 22,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 20,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 22,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 68,
+    "z": 39,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 68,
+    "z": 40,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 68,
+    "z": 41,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 68,
+    "z": 37,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 11,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 19,
+    "y": 66,
+    "z": 27,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 19,
+    "y": 66,
+    "z": 31,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 21,
+    "y": 66,
+    "z": 29,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 10,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 11,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 11,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 30,
+    "y": 65,
+    "z": 41,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 30,
+    "y": 65,
+    "z": 43,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 31,
+    "y": 67,
+    "z": 49,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 51,
+    "y": 72,
+    "z": 49,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 53,
+    "y": 72,
+    "z": 48,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ],
+  [
+   {
+    "x": 13,
+    "y": 69,
+    "z": 19,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 21,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 66,
+    "z": 28,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 11,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 66,
+    "z": 28,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 10,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 31,
+    "y": 65,
+    "z": 41,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 52,
+    "y": 72,
+    "z": 47,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 53,
+    "y": 72,
+    "z": 48,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Layers": [
+  [
+   {
+    "x": 5,
+    "y": 69,
+    "z": 41,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 45,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 45,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 45,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 11,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 52,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 53,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 52,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 50,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 52,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 53,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 16,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 53,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 53,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 28,
+    "y": 69,
+    "z": 54,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 36,
+    "y": 69,
+    "z": 54,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 37,
+    "y": 69,
+    "z": 51,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 38,
+    "y": 69,
+    "z": 51,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 49,
+    "y": 69,
+    "z": 42,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 52,
+    "y": 69,
+    "z": 43,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 5,
+    "y": 69,
+    "z": 41,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 44,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 47,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 43,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 48,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 49,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 53,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 54,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 50,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 79,
+    "z": 39,
+    "mob": "Shadow Assassin",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 52,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 16,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 51,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 53,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 29,
+    "y": 69,
+    "z": 54,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 36,
+    "y": 69,
+    "z": 53,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 37,
+    "y": 69,
+    "z": 50,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 37,
+    "y": 69,
+    "z": 53,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 52,
+    "y": 69,
+    "z": 37,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 54,
+    "y": 69,
+    "z": 40,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Leaves": [
+  [
+   {
+    "x": 15,
+    "y": 81,
+    "z": 10,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 81,
+    "z": 8,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 17,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 15,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 24,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 23,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 8,
+    "y": 70,
+    "z": 18,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 229.2
+   }
+  ],
+  [
+   {
+    "x": 14,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 15,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 18,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 27,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 24,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 28,
+    "y": 69,
+    "z": 24,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Logs": [
+  [
+   {
+    "x": 4,
+    "y": 69,
+    "z": 24,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 23,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 26,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 70,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 70,
+    "z": 17,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 70,
+    "z": 17,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Long Hall": [
+  [
+   {
+    "x": 10,
+    "y": 69,
+    "z": 10,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 20,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 24,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 23,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 29,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 11,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 13,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 20,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ]
+ ],
+ "Lots Of Floors": [
+  [
+   {
+    "x": 12,
+    "y": 60,
+    "z": 22,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 10,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 13,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 49,
+    "z": 5,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 21,
+    "y": 60,
+    "z": 23,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 21,
+    "y": 60,
+    "z": 24,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 23,
+    "y": 49,
+    "z": 4,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 23,
+    "y": 49,
+    "z": 11,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 24,
+    "y": 49,
+    "z": 6,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ],
+  [
+   {
+    "x": 10,
+    "y": 69,
+    "z": 16,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Mage": [
+  [
+   {
+    "x": 13,
+    "y": 51,
+    "z": 15,
+    "mob": "Lonely Spider",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 47,
+    "z": 13,
+    "mob": "Lonely Spider",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 39,
+    "z": 18,
+    "mob": "Lonely Spider",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 39,
+    "z": 19,
+    "mob": "Lonely Spider",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 34,
+    "z": 18,
+    "mob": "Lonely Spider",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 10,
+    "y": 63,
+    "z": 28,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 63,
+    "z": 29,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 44,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 76,
+    "z": 18,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 76,
+    "z": 35,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 48,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 76,
+    "z": 17,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 75,
+    "z": 49,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 76,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 76,
+    "z": 25,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 75,
+    "z": 49,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 45,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 75,
+    "z": 49,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 76,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 76,
+    "z": 26,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 76,
+    "z": 33,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 63,
+    "z": 32,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 63,
+    "z": 34,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Market": [
+  [
+   {
+    "x": 4,
+    "y": 79,
+    "z": 7,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 4,
+    "y": 86,
+    "z": 49,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 79,
+    "z": 6,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 86,
+    "z": 45,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 79,
+    "z": 9,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 86,
+    "z": 45,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 86,
+    "z": 48,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 86,
+    "z": 50,
+    "mob": "Skeleton Lord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 87,
+    "z": 14,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 19,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 87,
+    "z": 15,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 16,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 50,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 87,
+    "z": 12,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 14,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 47,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 51,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 44,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 49,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 67,
+    "z": 38,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 83,
+    "z": 4,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 67,
+    "z": 27,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 67,
+    "z": 35,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 67,
+    "z": 27,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 67,
+    "z": 28,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 67,
+    "z": 37,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 67,
+    "z": 37,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 37,
+    "y": 69,
+    "z": 48,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 37,
+    "y": 69,
+    "z": 50,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 39,
+    "y": 67,
+    "z": 36,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 40,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 42,
+    "y": 67,
+    "z": 38,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 42,
+    "y": 69,
+    "z": 47,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Melon": [
+  [
+   {
+    "x": 48,
+    "y": 69,
+    "z": 47,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Mossy": [
+  [
+   {
+    "x": 2,
+    "y": 89,
+    "z": 62,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 3,
+    "y": 89,
+    "z": 60,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 89,
+    "z": 61,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 89,
+    "z": 62,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 47,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 83,
+    "z": 38,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 78,
+    "z": 24,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 78,
+    "z": 30,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 44,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 70,
+    "z": 61,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 70,
+    "z": 62,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 70,
+    "z": 63,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 70,
+    "z": 64,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 70,
+    "z": 65,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 83,
+    "z": 37,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 43,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 48,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 50,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 78,
+    "z": 29,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 82,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 78,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 15,
+    "y": 70,
+    "z": 63,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Mural": [
+  [
+   {
+    "x": 7,
+    "y": 69,
+    "z": 5,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 7,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 8,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 12,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 9,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 10,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 6,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 7,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 9,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 22,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 21,
+    "y": 76,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 22,
+    "y": 76,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 76,
+    "z": 14,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 24,
+    "y": 76,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Museum": [
+  [
+   {
+    "x": 7,
+    "y": 69,
+    "z": 14,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 67,
+    "z": 28,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 67,
+    "z": 29,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 67,
+    "z": 26,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 67,
+    "z": 26,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 14,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 82,
+    "z": 41,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 67,
+    "z": 27,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 82,
+    "z": 55,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 82,
+    "z": 43,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 82,
+    "z": 44,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 82,
+    "z": 55,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 53,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 54,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 82,
+    "z": 57,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 82,
+    "z": 55,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 82,
+    "z": 56,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 51,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 82,
+    "z": 7,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 82,
+    "z": 8,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 82,
+    "z": 9,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 82,
+    "z": 10,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 31,
+    "y": 65,
+    "z": 32,
+    "mob": "Angry Archaeologist",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 44,
+    "y": 69,
+    "z": 51,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 44,
+    "y": 69,
+    "z": 54,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 45,
+    "y": 82,
+    "z": 54,
+    "mob": "Skeleton Lord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 46,
+    "y": 69,
+    "z": 51,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 46,
+    "y": 82,
+    "z": 51,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 48,
+    "y": 69,
+    "z": 55,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 49,
+    "y": 82,
+    "z": 53,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 49,
+    "y": 69,
+    "z": 54,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 51,
+    "y": 69,
+    "z": 43,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 52,
+    "y": 82,
+    "z": 17,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 53,
+    "y": 82,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 53,
+    "y": 69,
+    "z": 17,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 53,
+    "y": 82,
+    "z": 18,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 54,
+    "y": 82,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 54,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 55,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 55,
+    "y": 69,
+    "z": 18,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 55,
+    "y": 69,
+    "z": 45,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 51,
+    "y": 82,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 53,
+    "y": 82,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 232.0
+   },
+   {
+    "x": 54,
+    "y": 82,
+    "z": 16,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 56,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 264.4
+   }
+  ],
+  [
+   {
+    "x": 31,
+    "y": 65,
+    "z": 32,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Mushroom": [
+  [
+   {
+    "x": 8,
+    "y": 69,
+    "z": 10,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 125.2
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 11,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 11,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 8,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 154.7
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 8,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 19,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ]
+ ],
+ "New Trap": [
+  [
+   {
+    "x": 25,
+    "y": 62,
+    "z": 18,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 62,
+    "z": 21,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 62,
+    "z": 18,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 62,
+    "z": 18,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 25,
+    "y": 62,
+    "z": 18,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 322.0
+   },
+   {
+    "x": 25,
+    "y": 62,
+    "z": 19,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 198.3
+   },
+   {
+    "x": 25,
+    "y": 62,
+    "z": 21,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 7.0
+   },
+   {
+    "x": 27,
+    "y": 62,
+    "z": 20,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 60.5
+   }
+  ],
+  [
+   {
+    "x": 25,
+    "y": 62,
+    "z": 19,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 174.4
+   },
+   {
+    "x": 26,
+    "y": 62,
+    "z": 21,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 232.0
+   },
+   {
+    "x": 26,
+    "y": 62,
+    "z": 22,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 271.4
+   },
+   {
+    "x": 27,
+    "y": 62,
+    "z": 19,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 351.6
+   }
+  ],
+  [
+   {
+    "x": 25,
+    "y": 62,
+    "z": 21,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 62,
+    "z": 22,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 27,
+    "y": 62,
+    "z": 19,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 25,
+    "y": 62,
+    "z": 21,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 62,
+    "z": 19,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 27,
+    "y": 62,
+    "z": 18,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ],
+  [
+   {
+    "x": 24,
+    "y": 62,
+    "z": 18,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 62,
+    "z": 19,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 62,
+    "z": 22,
+    "mob": "Deathmite",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Overgrown Chains": [
+  [
+   {
+    "x": 4,
+    "y": 66,
+    "z": 11,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 66,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 66,
+    "z": 15,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 66,
+    "z": 13,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 66,
+    "z": 11,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 66,
+    "z": 10,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 66,
+    "z": 15,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 66,
+    "z": 9,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 66,
+    "z": 16,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 3,
+    "y": 66,
+    "z": 10,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 69,
+    "z": 25,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 66,
+    "z": 14,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 24,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 66,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 66,
+    "z": 12,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 25,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 66,
+    "z": 12,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 66,
+    "z": 18,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 66,
+    "z": 15,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 66,
+    "z": 10,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 66,
+    "z": 9,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 66,
+    "z": 14,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 66,
+    "z": 19,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 66,
+    "z": 21,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 26,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 24,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 28,
+    "y": 69,
+    "z": 26,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Painting": [
+  [
+   {
+    "x": 2,
+    "y": 69,
+    "z": 22,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 76,
+    "z": 15,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 5,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 76,
+    "z": 13,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 4,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 12,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 14,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 26,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Pedestal": [
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 36,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 42,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 80,
+    "z": 45,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 20,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 79,
+    "z": 60,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 79,
+    "z": 59,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 22,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 36,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 37,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 79,
+    "z": 56,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 79,
+    "z": 59,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 11,
+    "y": 79,
+    "z": 57,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 80,
+    "z": 17,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 79,
+    "z": 58,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 79,
+    "z": 61,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 79,
+    "z": 5,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 79,
+    "z": 60,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Perch": [
+  [
+   {
+    "x": 10,
+    "y": 66,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 66,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 66,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 66,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 66,
+    "z": 18,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 66,
+    "z": 13,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 66,
+    "z": 17,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 66,
+    "z": 19,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 66,
+    "z": 20,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 66,
+    "z": 16,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 66,
+    "z": 20,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 66,
+    "z": 23,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 15,
+    "mob": "Sniper",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ],
+  [
+   {
+    "x": 10,
+    "y": 66,
+    "z": 13,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 66,
+    "z": 21,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 66,
+    "z": 23,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 66,
+    "z": 16,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 66,
+    "z": 22,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 15,
+    "mob": "Sniper",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Pipes": [
+  [
+   {
+    "x": 3,
+    "y": 69,
+    "z": 68,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 3,
+    "y": 69,
+    "z": 71,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 73,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 85,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 68,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 70,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 71,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 116,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 114,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 112,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 114,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 116,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 117,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 118,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 114,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 50,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 51,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 54,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 22,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 25,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 115,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 23,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 51,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 54,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 22,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 25,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 53,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 25,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 3,
+    "y": 69,
+    "z": 73,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 69,
+    "z": 71,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 69,
+    "z": 89,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 85,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 68,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 71,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 72,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 112,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 70,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 115,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 113,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 114,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 115,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 117,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 118,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 55,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 117,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 118,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 25,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 26,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 51,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 55,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 24,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 51,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 56,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 22,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 27,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 3,
+    "y": 69,
+    "z": 70,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 3,
+    "y": 69,
+    "z": 71,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 4,
+    "y": 69,
+    "z": 89,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 73,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 85,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 113,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 68,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 113,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 70,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 73,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 113,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 112,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 114,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 116,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 117,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 24,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 114,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 117,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 51,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 52,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 54,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 21,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 56,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 26,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 52,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 26,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Pit": [
+  [
+   {
+    "x": 2,
+    "y": 69,
+    "z": 42,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 4,
+    "y": 69,
+    "z": 43,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 4,
+    "y": 69,
+    "z": 79,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 40,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 78,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 78,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 67,
+    "z": 78,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 67,
+    "z": 62,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 67,
+    "z": 81,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 68,
+    "z": 104,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 48,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 64,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 77,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 79,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 83,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 67,
+    "z": 50,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 67,
+    "z": 51,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 67,
+    "z": 59,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 67,
+    "z": 61,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 101,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 102,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 105,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 68,
+    "z": 101,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 68,
+    "z": 106,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 23,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 67,
+    "z": 60,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 25,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 78,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 77,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Prison Cell": [
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 24,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 26,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Quartz Knight": [
+  [
+   {
+    "x": 5,
+    "y": 69,
+    "z": 40,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 78,
+    "z": 45,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 38,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 70,
+    "z": 57,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 39,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 70,
+    "z": 56,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 70,
+    "z": 59,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 68,
+    "z": 110,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 68,
+    "z": 111,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 68,
+    "z": 113,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 68,
+    "z": 114,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 80,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 81,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 68,
+    "z": 113,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 82,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 45,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 79,
+    "z": 5,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 42,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 79,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 66,
+    "z": 93,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 49,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 48,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 66,
+    "z": 95,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 44,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 48,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 10,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 11,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 14,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 15,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 70,
+    "z": 56,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 70,
+    "z": 56,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 78,
+    "z": 37,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 78,
+    "z": 38,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 70,
+    "z": 66,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 83,
+    "z": 21,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 78,
+    "z": 39,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 70,
+    "z": 68,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 27,
+    "y": 70,
+    "z": 66,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Raccoon": [
+  [
+   {
+    "x": 6,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 16,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 15,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 13,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 14,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 11,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 16,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 15,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 12,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 21,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Rails": [
+  [
+   {
+    "x": 47,
+    "y": 69,
+    "z": 15,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Red Blue": [
+  [
+   {
+    "x": 13,
+    "y": 69,
+    "z": 77,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 92,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 81,
+    "z": 72,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 76,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 78,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 81,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 91,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 81,
+    "z": 72,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 77,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 79,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 90,
+    "z": 92,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 77,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 90,
+    "z": 92,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 81,
+    "z": 69,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 90,
+    "z": 92,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 73,
+    "z": 90,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 15,
+    "y": 69,
+    "z": 15,
+    "mob": "Shadow Assassin",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Redstone Crypt": [
+  [
+   {
+    "x": 7,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 8,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 20,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 20,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 9,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 24,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 20,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 8,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ]
+ ],
+ "Redstone Warrior": [
+  [
+   {
+    "x": 9,
+    "y": 69,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 18,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 8,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 11,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 8,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 7,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 65,
+    "z": 24,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 65,
+    "z": 24,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 53,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 54,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 51,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Ritual": [
+  [
+   {
+    "x": 12,
+    "y": 87,
+    "z": 7,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 87,
+    "z": 11,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 87,
+    "z": 12,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 16,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 97,
+    "z": 6,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 97,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 136.4
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 12,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 97,
+    "z": 7,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 97,
+    "z": 9,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 95,
+    "z": 21,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 22,
+    "y": 63,
+    "z": 19,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 63,
+    "z": 21,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Sarcophagus": [
+  [
+   {
+    "x": 12,
+    "y": 67,
+    "z": 17,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 67,
+    "z": 14,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 67,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 67,
+    "z": 12,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 67,
+    "z": 17,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 67,
+    "z": 13,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Scaffolding": [
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 19,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 18,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 21,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 11,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 18,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 20,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 21,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Shadow Assassin": [
+  [
+   {
+    "x": 4,
+    "y": 81,
+    "z": 25,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 5,
+    "y": 81,
+    "z": 24,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 11,
+    "y": 84,
+    "z": 6,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 84,
+    "z": 1,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 84,
+    "z": 5,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 20,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 84,
+    "z": 5,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 84,
+    "z": 5,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 84,
+    "z": 2,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 20,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 18,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 77,
+    "z": 5,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 77,
+    "z": 9,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 77,
+    "z": 10,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 24,
+    "y": 79,
+    "z": 20,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 25,
+    "y": 79,
+    "z": 20,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 79,
+    "z": 22,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 31,
+    "y": 79,
+    "z": 25,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Skull": [
+  [
+   {
+    "x": 3,
+    "y": 66,
+    "z": 55,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 66,
+    "z": 59,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 66,
+    "z": 52,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 48,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Slabs": [
+  [
+   {
+    "x": 3,
+    "y": 73,
+    "z": 15,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 4,
+    "y": 73,
+    "z": 13,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 73,
+    "z": 19,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 73,
+    "z": 20,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 7,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 8,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 5,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Slime": [
+  [
+   {
+    "x": 4,
+    "y": 68,
+    "z": 76,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 53,
+    "z": 60,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 68,
+    "z": 77,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 16,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 68,
+    "z": 34,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 53,
+    "z": 53,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 53,
+    "z": 54,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 68,
+    "z": 79,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 68,
+    "z": 30,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 53,
+    "z": 59,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 53,
+    "z": 60,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 68,
+    "z": 77,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 68,
+    "z": 35,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 67,
+    "z": 58,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 67,
+    "z": 62,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 39,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 48,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 54,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 67,
+    "z": 61,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 90,
+    "z": 88,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 18,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 19,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 53,
+    "z": 43,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 68,
+    "z": 84,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 90,
+    "z": 88,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 53,
+    "z": 49,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 90,
+    "z": 85,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 18,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 53,
+    "z": 54,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 5,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 53,
+    "z": 46,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 53,
+    "z": 47,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 5,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 20,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 53,
+    "z": 50,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 18,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 90,
+    "z": 87,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 15,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 90,
+    "z": 86,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 6,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 53,
+    "z": 39,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 68,
+    "z": 78,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 90,
+    "z": 82,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 68,
+    "z": 83,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 76,
+    "z": 86,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 53,
+    "z": 43,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 68,
+    "z": 76,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 68,
+    "z": 40,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 87,
+    "z": 54,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 68,
+    "z": 79,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 87,
+    "z": 52,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 87,
+    "z": 58,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 68,
+    "z": 78,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 68,
+    "z": 39,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 87,
+    "z": 51,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 87,
+    "z": 59,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 87,
+    "z": 60,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 76,
+    "z": 88,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 68,
+    "z": 38,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 87,
+    "z": 57,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 68,
+    "z": 77,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 68,
+    "z": 78,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 16,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 87,
+    "z": 58,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 68,
+    "z": 78,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 13,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 17,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 7,
+    "y": 68,
+    "z": 77,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 68,
+    "z": 79,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 68,
+    "z": 75,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 68,
+    "z": 81,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 68,
+    "z": 82,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 53,
+    "z": 55,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 52,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 53,
+    "z": 57,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 53,
+    "z": 54,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 68,
+    "z": 77,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 68,
+    "z": 79,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 68,
+    "z": 80,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 53,
+    "z": 60,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 5,
+    "y": 53,
+    "z": 54,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 68,
+    "z": 79,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 53,
+    "z": 54,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 53,
+    "z": 56,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 17,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 68,
+    "z": 79,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 68,
+    "z": 30,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 53,
+    "z": 52,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 68,
+    "z": 76,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 68,
+    "z": 31,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 68,
+    "z": 34,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 43,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 46,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 49,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 53,
+    "z": 56,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 53,
+    "z": 54,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 68,
+    "z": 81,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 13,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 53,
+    "z": 40,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 53,
+    "z": 52,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 53,
+    "z": 55,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 53,
+    "z": 56,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 68,
+    "z": 75,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 68,
+    "z": 80,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 16,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 17,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 53,
+    "z": 47,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 68,
+    "z": 78,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 7,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 53,
+    "z": 46,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 68,
+    "z": 77,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 3,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 77,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 7,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 12,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 68,
+    "z": 81,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 4,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 53,
+    "z": 43,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 68,
+    "z": 78,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 13,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 15,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 68,
+    "z": 81,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 68,
+    "z": 77,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 68,
+    "z": 80,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Sloth": [
+  [
+   {
+    "x": 7,
+    "y": 69,
+    "z": 15,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 16,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 24,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 22,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Small Stairs": [
+  [
+   {
+    "x": 24,
+    "y": 69,
+    "z": 7,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 24,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 8,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 25,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 5,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 26,
+    "y": 69,
+    "z": 25,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Small Waterfall": [
+  [
+   {
+    "x": 9,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 12,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 18,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 12,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 11,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 22,
+    "y": 74,
+    "z": 18,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 22,
+    "y": 74,
+    "z": 25,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ],
+  [
+   {
+    "x": 6,
+    "y": 69,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 11,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 12,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 20,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 20,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 74,
+    "z": 18,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 74,
+    "z": 25,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Spider": [
+  [
+   {
+    "x": 6,
+    "y": 53,
+    "z": 20,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 6,
+    "y": 83,
+    "z": 23,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 6,
+    "y": 73,
+    "z": 28,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 6,
+    "y": 73,
+    "z": 31,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 6,
+    "y": 73,
+    "z": 39,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 7,
+    "y": 53,
+    "z": 19,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 7,
+    "y": 83,
+    "z": 23,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 10,
+    "y": 55,
+    "z": 27,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 10,
+    "y": 55,
+    "z": 30,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 21,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 12,
+    "y": 55,
+    "z": 27,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 13,
+    "y": 48,
+    "z": 32,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 49,
+    "z": 10,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 49,
+    "z": 13,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 20,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 14,
+    "y": 55,
+    "z": 28,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 49,
+    "z": 15,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 15,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 17,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 49,
+    "z": 19,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 49,
+    "z": 25,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 55,
+    "z": 27,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 15,
+    "y": 55,
+    "z": 29,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 16,
+    "y": 49,
+    "z": 19,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 19,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 16,
+    "y": 49,
+    "z": 24,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 16,
+    "y": 49,
+    "z": 25,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 49,
+    "z": 15,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 17,
+    "y": 48,
+    "z": 30,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 49,
+    "z": 10,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 49,
+    "z": 14,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 49,
+    "z": 16,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 49,
+    "z": 18,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 18,
+    "y": 49,
+    "z": 25,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 19,
+    "y": 49,
+    "z": 16,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 21,
+    "y": 55,
+    "z": 28,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 23,
+    "y": 83,
+    "z": 22,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 23,
+    "y": 55,
+    "z": 28,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 23,
+    "y": 55,
+    "z": 29,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 24,
+    "y": 77,
+    "z": 5,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 24,
+    "y": 77,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 24,
+    "y": 73,
+    "z": 39,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 25,
+    "y": 77,
+    "z": 6,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 25,
+    "y": 77,
+    "z": 7,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 25,
+    "y": 83,
+    "z": 20,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 36,
+    "y": 83,
+    "z": 39,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 36,
+    "y": 83,
+    "z": 42,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 44,
+    "y": 55,
+    "z": 41,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 45,
+    "y": 55,
+    "z": 40,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 46,
+    "y": 55,
+    "z": 40,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 48,
+    "y": 46,
+    "z": 42,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 49,
+    "y": 46,
+    "z": 43,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 50,
+    "y": 46,
+    "z": 43,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 51,
+    "y": 46,
+    "z": 45,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 51,
+    "y": 46,
+    "z": 47,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 52,
+    "y": 46,
+    "z": 43,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 53,
+    "y": 46,
+    "z": 51,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 54,
+    "y": 46,
+    "z": 45,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   },
+   {
+    "x": 54,
+    "y": 46,
+    "z": 47,
+    "mob": "Lonely Spider",
+    "starred": false,
+    "yaw": 180.0
+   }
+  ]
+ ],
+ "Spikes": [
+  [
+   {
+    "x": 4,
+    "y": 91,
+    "z": 6,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 54,
+    "z": 19,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 54,
+    "z": 20,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 4,
+    "y": 91,
+    "z": 21,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 5,
+    "y": 54,
+    "z": 19,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 54,
+    "z": 18,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 54,
+    "z": 22,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 9,
+    "y": 91,
+    "z": 22,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 91,
+    "z": 16,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 54,
+    "z": 21,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 10,
+    "y": 54,
+    "z": 24,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 91,
+    "z": 9,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 91,
+    "z": 26,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 15,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 67,
+    "z": 18,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 91,
+    "z": 21,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 91,
+    "z": 11,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 91,
+    "z": 26,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 54,
+    "z": 16,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 54,
+    "z": 19,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 73,
+    "z": 10,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 73,
+    "z": 13,
+    "mob": "Sniper",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 73,
+    "z": 16,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 54,
+    "z": 20,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 91,
+    "z": 16,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 24,
+    "y": 91,
+    "z": 21,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 90.0
+   },
+   {
+    "x": 25,
+    "y": 70,
+    "z": 20,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 90.0
+   }
+  ]
+ ],
+ "Staircase": [
+  [
+   {
+    "x": 4,
+    "y": 69,
+    "z": 18,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 5,
+    "y": 69,
+    "z": 9,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 11,
+    "y": 78,
+    "z": 23,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 13,
+    "y": 65,
+    "z": 10,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 65,
+    "z": 11,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 14,
+    "y": 65,
+    "z": 16,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 26,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 65,
+    "z": 14,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 17,
+    "y": 78,
+    "z": 26,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 23,
+    "y": 81,
+    "z": 16,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 24,
+    "y": 74,
+    "z": 17,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 24,
+    "y": 81,
+    "z": 19,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 270.0
+   },
+   {
+    "x": 25,
+    "y": 74,
+    "z": 12,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 74,
+    "z": 13,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 270.0
+   },
+   {
+    "x": 26,
+    "y": 81,
+    "z": 15,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 270.0
+   }
+  ]
+ ],
+ "Stairs": [
+  [
+   {
+    "x": 5,
+    "y": 83,
+    "z": 16,
+    "mob": "Angry Archaeologist",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 84,
+    "z": 52,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 79,
+    "z": 33,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 79,
+    "z": 29,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 84,
+    "z": 56,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 45,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 79,
+    "z": 32,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 44,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 79,
+    "z": 30,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 45,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 50,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 47,
+    "mob": "Angry Archaeologist",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 49,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 45,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 70,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 46,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 70,
+    "z": 15,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 71,
+    "z": 26,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 70,
+    "z": 16,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 71,
+    "z": 28,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 29,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 31,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 69,
+    "z": 30,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 90,
+    "z": 51,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 90,
+    "z": 50,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 90,
+    "z": 55,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 69,
+    "z": 31,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 90,
+    "z": 48,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 27,
+    "y": 90,
+    "z": 50,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 28,
+    "y": 90,
+    "z": 49,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 29,
+    "y": 69,
+    "z": 15,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 29,
+    "y": 79,
+    "z": 30,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 30,
+    "y": 79,
+    "z": 9,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 30,
+    "y": 69,
+    "z": 13,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 31,
+    "y": 79,
+    "z": 32,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 31,
+    "y": 71,
+    "z": 53,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 31,
+    "y": 90,
+    "z": 53,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 31,
+    "y": 71,
+    "z": 54,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 32,
+    "y": 79,
+    "z": 11,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 32,
+    "y": 69,
+    "z": 35,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 32,
+    "y": 69,
+    "z": 37,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 32,
+    "y": 71,
+    "z": 48,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 32,
+    "y": 90,
+    "z": 54,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 33,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 33,
+    "y": 71,
+    "z": 52,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 34,
+    "y": 69,
+    "z": 29,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 34,
+    "y": 69,
+    "z": 36,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 34,
+    "y": 69,
+    "z": 37,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 34,
+    "y": 71,
+    "z": 52,
+    "mob": "Zombie Commander",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 34,
+    "y": 81,
+    "z": 55,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 35,
+    "y": 69,
+    "z": 31,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 36,
+    "y": 81,
+    "z": 56,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 38,
+    "y": 81,
+    "z": 53,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 49,
+    "y": 70,
+    "z": 21,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 51,
+    "y": 70,
+    "z": 21,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 54,
+    "y": 79,
+    "z": 43,
+    "mob": "Sniper",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 56,
+    "y": 79,
+    "z": 32,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 56,
+    "y": 79,
+    "z": 33,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 57,
+    "y": 79,
+    "z": 34,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 58,
+    "y": 79,
+    "z": 41,
+    "mob": "Sniper",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 58,
+    "y": 79,
+    "z": 48,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 58,
+    "y": 79,
+    "z": 51,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 3,
+    "y": 82,
+    "z": 45,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 84,
+    "z": 52,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 84,
+    "z": 56,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 3,
+    "y": 82,
+    "z": 45,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 84,
+    "z": 52,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 84,
+    "z": 56,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 3,
+    "y": 82,
+    "z": 45,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 84,
+    "z": 52,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 84,
+    "z": 56,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 47,
+    "mob": "Lost Adventurer",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Waterfall": [
+  [
+   {
+    "x": 7,
+    "y": 71,
+    "z": 98,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 71,
+    "z": 101,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 107,
+    "mob": "Zombie Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 108,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 60,
+    "z": 74,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 113,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 114,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 60,
+    "z": 76,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 60,
+    "z": 79,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 61,
+    "z": 51,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 60,
+    "z": 78,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 110,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 112,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 20,
+    "y": 71,
+    "z": 100,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 7,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 61,
+    "z": 53,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 71,
+    "z": 97,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 7,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 69,
+    "z": 7,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 71,
+    "z": 97,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   }
+  ]
+ ],
+ "Well": [
+  [
+   {
+    "x": 56,
+    "y": 59,
+    "z": 52,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 180.0
+   }
+  ]
+ ],
+ "Wizard": [
+  [
+   {
+    "x": 4,
+    "y": 66,
+    "z": 58,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 5,
+    "y": 88,
+    "z": 60,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 83,
+    "z": 47,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 84,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 89,
+    "z": 26,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 81,
+    "z": 27,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 81,
+    "z": 28,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 7,
+    "y": 88,
+    "z": 61,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 81,
+    "z": 28,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 81,
+    "z": 29,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 8,
+    "y": 88,
+    "z": 59,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 81,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 52,
+    "z": 57,
+    "mob": "Crypt Lurker",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 10,
+    "y": 69,
+    "z": 82,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 28,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 68,
+    "z": 47,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 12,
+    "y": 52,
+    "z": 56,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 13,
+    "y": 68,
+    "z": 48,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 81,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 88,
+    "z": 36,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 68,
+    "z": 48,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 68,
+    "z": 49,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 14,
+    "y": 52,
+    "z": 59,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 81,
+    "z": 8,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 88,
+    "z": 36,
+    "mob": "Zombie Lord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 88,
+    "z": 38,
+    "mob": "Crypt Dreadlord",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 52,
+    "z": 39,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 52,
+    "z": 48,
+    "mob": "Withermancer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 67,
+    "mob": "Skeleton Lord",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 15,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 88,
+    "z": 35,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 47,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 67,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 14,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 17,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 90,
+    "z": 27,
+    "mob": "Super Archer",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 17,
+    "y": 68,
+    "z": 48,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 81,
+    "z": 10,
+    "mob": "Super Tank Zombie",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 28,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 18,
+    "y": 90,
+    "z": 28,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 81,
+    "z": 5,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 52,
+    "z": 38,
+    "mob": "Zombie Knight",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 52,
+    "z": 39,
+    "mob": "Zombie Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 19,
+    "y": 69,
+    "z": 82,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 90,
+    "z": 29,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 81,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 84,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 84,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 0.0
+   },
+   {
+    "x": 24,
+    "y": 83,
+    "z": 48,
+    "mob": "Fels",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 25,
+    "y": 75,
+    "z": 36,
+    "mob": "Skeleton Soldier",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 73,
+    "z": 26,
+    "mob": "Skeleton Master",
+    "starred": false,
+    "yaw": 0.0
+   },
+   {
+    "x": 26,
+    "y": 66,
+    "z": 36,
+    "mob": "Crypt Souleater",
+    "starred": false,
+    "yaw": 0.0
+   }
+  ],
+  [
+   {
+    "x": 13,
+    "y": 81,
+    "z": 3,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 158.9
+   },
+   {
+    "x": 17,
+    "y": 81,
+    "z": 7,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 220.8
+   },
+   {
+    "x": 19,
+    "y": 81,
+    "z": 5,
+    "mob": "Zombie Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 19,
+    "y": 81,
+    "z": 8,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 52.0
+   },
+   {
+    "x": 20,
+    "y": 81,
+    "z": 9,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 306.6
+   }
+  ],
+  [
+   {
+    "x": 5,
+    "y": 69,
+    "z": 83,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 6,
+    "y": 69,
+    "z": 80,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 79,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 7,
+    "y": 69,
+    "z": 84,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 17,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 68,
+    "z": 46,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 68,
+    "z": 48,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 13,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 15,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 14,
+    "y": 69,
+    "z": 18,
+    "mob": "Super Archer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 14,
+    "mob": "Crypt Lurker",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 15,
+    "y": 69,
+    "z": 27,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 13,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 47,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 68,
+    "z": 49,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 16,
+    "y": 69,
+    "z": 66,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 69,
+    "z": 16,
+    "mob": "Super Tank Zombie",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 17,
+    "y": 68,
+    "z": 49,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 17,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 69,
+    "z": 32,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 18,
+    "y": 68,
+    "z": 47,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 80,
+    "mob": "Zombie Commander",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 21,
+    "y": 69,
+    "z": 83,
+    "mob": "Withermancer",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 22,
+    "y": 69,
+    "z": 83,
+    "mob": "Skeleton Soldier",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 23,
+    "y": 69,
+    "z": 81,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ],
+  [
+   {
+    "x": 6,
+    "y": 69,
+    "z": 82,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 8,
+    "y": 69,
+    "z": 83,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 319.2
+   },
+   {
+    "x": 9,
+    "y": 69,
+    "z": 82,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 11,
+    "y": 68,
+    "z": 47,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 149.1
+   },
+   {
+    "x": 11,
+    "y": 69,
+    "z": 80,
+    "mob": "Crypt Dreadlord",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 12,
+    "y": 69,
+    "z": 14,
+    "mob": "Zombie Knight",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 13,
+    "mob": "Skeleton Master",
+    "starred": true,
+    "yaw": 90.0
+   },
+   {
+    "x": 13,
+    "y": 69,
+    "z": 18,
+    "mob": "Crypt Souleater",
+    "starred": true,
+    "yaw": 18.3
+   },
+   {
+    "x": 13,
+    "y": 68,
+    "z": 47,
+    "mob": "Fels",
+    "starred": true,
+    "yaw": 90.0
+   }
+  ]
+ ]
+}

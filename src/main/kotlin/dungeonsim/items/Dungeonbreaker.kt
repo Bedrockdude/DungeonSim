@@ -39,11 +39,11 @@ object Dungeonbreaker {
         if (here.type == RoomType.PUZZLE) {
             player.sendOverlayMessage(Component.literal("§cThe Dungeonbreaker doesn't work in puzzle rooms!")); return
         }
-        val c = charges.getOrPut(player.uuid) { MAX_CHARGES }
+        val c = if (dungeonsim.SimOptions.infiniteCharges) MAX_CHARGES else charges.getOrPut(player.uuid) { MAX_CHARGES }
         if (c <= 0) {
             player.sendOverlayMessage(Component.literal("§cNo charges left!")); return
         }
-        charges[player.uuid] = c - 1
+        if (!dungeonsim.SimOptions.infiniteCharges) charges[player.uuid] = c - 1
         val queue = broken.getOrPut(player.uuid) { ArrayDeque() }
         queue.addLast(pos.immutable() to state)
         if (queue.size > MAX_BROKEN) {

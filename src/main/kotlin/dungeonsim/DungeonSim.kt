@@ -1,5 +1,6 @@
 package dungeonsim
 
+import com.mojang.brigadier.arguments.BoolArgumentType
 import com.mojang.brigadier.arguments.IntegerArgumentType
 import com.mojang.brigadier.arguments.StringArgumentType
 import dungeonsim.dungeon.BossPortal
@@ -40,22 +41,36 @@ object DungeonSim : ModInitializer {
     @Volatile
     var pendingLayout: String? = null
 
+    private var pingId = 0
+
     var dungeon: Dungeon? = null
         private set
 
     private const val LAYOUT_FILE = "dungeonsim_layout.txt"
 
     override fun onInitialize() {
+        // A new dungeon world gets the boss arena's region files before any of its chunks load.
+        ServerLifecycleEvents.SERVER_STARTING.register { server -> if (pendingLayout != null) dungeonsim.boss.BossWorld.install(server) }
         ServerLifecycleEvents.SERVER_STARTED.register(::onServerStarted)
         ServerLifecycleEvents.SERVER_STOPPING.register {
+            dungeonsim.boss.BossFight.stop()
             dungeon = null
             BossPortal.reset()
             dungeonsim.dungeon.MobHealth.reset()
+            dungeonsim.stats.PlayerStats.clear()
             dungeonsim.dungeon.FallingFloors.reset()
             DungeonItems.reset()
             QuizPuzzle.active = null
         }
-        ServerTickEvents.END_SERVER_TICK.register { dungeon?.tick() }
+        ServerTickEvents.END_SERVER_TICK.register { server ->
+            val d = dungeon ?: return@register
+            d.tick()
+            // Hypixel sends every player one ping packet per server tick, and SkyBlock mods (Odin, NoammAddons) count
+            // those to keep server-tick timers: dragon spawn countdowns, puzzle timers. The id must not be 0.
+            if (--pingId == 0) pingId = -1
+            val ping = net.minecraft.network.protocol.common.ClientboundPingPacket(pingId)
+            for (p in server.playerList.players) p.connection.send(ping)
+        }
 
         ServerPlayConnectionEvents.JOIN.register { handler, _, server ->
             server.execute { dungeon?.onPlayerJoin(handler.player) }
@@ -65,11 +80,13 @@ object DungeonSim : ModInitializer {
             d.deaths++
             d.broadcast("§c☠ §7${newPlayer.name.string} died and became a ghost... respawning at the Entrance.")
             d.onPlayerJoin(newPlayer)
+            dungeonsim.boss.BossFight.onRespawn(newPlayer)
         }
 
         UseBlockCallback.EVENT.register { player, level, hand, hit ->
             val d = dungeon ?: return@register InteractionResult.PASS
             if (level.isClientSide || player !is ServerPlayer) return@register InteractionResult.PASS
+            if (dungeonsim.boss.BossFight.interactBlock(player, hit.blockPos)) return@register InteractionResult.SUCCESS
             if (d.interactBlock(player, hit.blockPos)) return@register InteractionResult.SUCCESS
             val stack = player.getItemInHand(hand)
             val item = dungeonsim.items.DungeonItem.of(stack)
@@ -88,6 +105,7 @@ object DungeonSim : ModInitializer {
         AttackBlockCallback.EVENT.register { player, level, hand, pos, _ ->
             val d = dungeon ?: return@register InteractionResult.PASS
             if (level.isClientSide || player !is ServerPlayer) return@register InteractionResult.PASS
+            if (dungeonsim.boss.BossFight.interactBlock(player, pos)) return@register InteractionResult.SUCCESS
             if (d.interactBlock(player, pos)) return@register InteractionResult.SUCCESS
             if (DungeonItems.leftClickBlock(player, player.getItemInHand(hand), d, pos)) return@register InteractionResult.SUCCESS
             InteractionResult.PASS
@@ -96,14 +114,16 @@ object DungeonSim : ModInitializer {
         UseEntityCallback.EVENT.register { player, level, _, entity, _ ->
             val d = dungeon ?: return@register InteractionResult.PASS
             if (level.isClientSide || player !is ServerPlayer) return@register InteractionResult.PASS
+            if (dungeonsim.boss.BossFight.interactEntity(player, entity)) return@register InteractionResult.SUCCESS
             if (entity.entityTags().contains(Dungeon.MORT_TAG)) {
                 d.ready(player)
                 return@register InteractionResult.SUCCESS
             }
             InteractionResult.PASS
         }
-        ServerLivingEntityEvents.ALLOW_DAMAGE.register { entity, source, _ ->
+        ServerLivingEntityEvents.ALLOW_DAMAGE.register { entity, source, amount ->
             val d = dungeon ?: return@register true
+            if (entity is ServerPlayer) return@register dungeonsim.stats.PlayerStats.allowDamage(entity, source, amount, d)
             if (entity is Player) return@register true
             if (!d.tagged(entity)) return@register true
             if (entity.entityTags().contains(Dungeon.MORT_TAG)) return@register false
@@ -153,16 +173,63 @@ object DungeonSim : ModInitializer {
                         DungeonItems.openItemsMenu(ctx.source.playerOrException, dungeon)
                         1
                     })
+                    .then(Commands.literal("stats").executes { ctx ->
+                        val player = ctx.source.playerOrException
+                        if (dungeon == null) return@executes 0
+                        val stats = dungeonsim.stats.PlayerStats.stats(player)
+                        player.sendSystemMessage(dungeonsim.dungeon.LegacyText.of("§a§lYour Stats §7(config/dungeonsim/stats.json, + held item)"))
+                        for (s in dungeonsim.stats.Stat.entries) {
+                            val v = stats[s] ?: continue
+                            player.sendSystemMessage(dungeonsim.dungeon.LegacyText.of(" ${s.color}${s.symbol} ${s.label} §f${s.format(v)}"))
+                        }
+                        1
+                    })
+                    .then(Commands.literal("options").executes { ctx ->
+                        SimOptionsMenu.open(ctx.source.playerOrException)
+                        1
+                    }.apply {
+                        for (o in SimOptions.Option.entries) then(Commands.literal(o.key)
+                            .executes { ctx ->
+                                SimOptionsMenu.toggle(o)
+                                ctx.source.playerOrException.sendSystemMessage(dungeonsim.dungeon.LegacyText.of("§7${o.label}: ${if (SimOptions[o]) "§aON" else "§cOFF"}"))
+                                1
+                            }
+                            .then(Commands.argument("value", BoolArgumentType.bool()).executes { ctx ->
+                                if (SimOptions[o] != BoolArgumentType.getBool(ctx, "value")) SimOptionsMenu.toggle(o)
+                                ctx.source.playerOrException.sendSystemMessage(dungeonsim.dungeon.LegacyText.of("§7${o.label}: ${if (SimOptions[o]) "§aON" else "§cOFF"}"))
+                                1
+                            }))
+                    })
+                    // boss <phase> [shortcut]: (re)starts one phase of the boss fight, e.g. "boss p5" or "boss p5 dragons".
+                    .then(Commands.literal("boss").apply {
+                        for ((phase, _) in dungeonsim.boss.BossFight.PHASES) {
+                            then(Commands.literal(phase).executes { ctx -> startBoss(ctx.source.playerOrException, phase, null) }.apply {
+                                for (v in dungeonsim.boss.BossFight.VARIANTS[phase].orEmpty()) then(Commands.literal(v).executes { ctx -> startBoss(ctx.source.playerOrException, phase, v) })
+                            })
+                        }
+                        then(Commands.literal("stop").executes { _ -> dungeonsim.boss.BossFight.stop(); 1 })
+                    })
                     .then(Commands.literal("start").executes { ctx ->
                         dungeon?.ready(ctx.source.playerOrException)
                         1
                     })
             )
+            // /stats: the equipment menu, for swapping armour (not to be confused with "/dungeonsim stats", which lists stats in chat).
+            dispatcher.register(Commands.literal("stats").executes { ctx ->
+                if (dungeon == null) return@executes 0
+                StatsMenu.open(ctx.source.playerOrException)
+                1
+            })
             dispatcher.register(Commands.literal("items").executes { ctx ->
                 DungeonItems.openItemsMenu(ctx.source.playerOrException, dungeon)
                 1
             })
         }
+    }
+
+    private fun startBoss(player: ServerPlayer, phase: String, variant: String?): Int {
+        val d = dungeon ?: return 0
+        return if (dungeonsim.boss.BossFight.start(d, phase, d.players().ifEmpty { listOf(player) }, variant)) 1 else 0
     }
 
     fun onSwing(player: ServerPlayer) {

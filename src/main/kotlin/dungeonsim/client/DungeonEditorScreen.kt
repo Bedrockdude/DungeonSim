@@ -78,13 +78,17 @@ class DungeonEditorScreen(private val parent: Screen) : Screen(Component.literal
         addRenderableWidget(filterButton)
 
         val by = height - 24
-        val bw = 64
+        val bw = 58
         val buttons = listOf(
             "Back" to { onClose() },
             "Clear" to { layout.clear(); setStatus("Cleared the grid.") },
             "Generate" to { generate() },
+            "Saved..." to { minecraft.setScreen(SavedLayoutsScreen(this)) },
             "Inventory" to { minecraft.setScreen(LoadoutScreen(this)) },
+            "Options" to { minecraft.setScreen(OptionsScreen(this)) },
             "Auto Start" to { layout.autoStart = !layout.autoStart; rebuildWidgets() },
+            "Route Studio" to { (RouteStudio.current() ?: DungeonLayout.studioRooms().firstOrNull())?.let(RouteStudio::start) },
+            "Boss: P5" to { playBoss("p5") },
             "Play" to { play() },
         )
         val startX = width / 2 - (buttons.size * (bw + 6) - 6) / 2
@@ -129,6 +133,13 @@ class DungeonEditorScreen(private val parent: Screen) : Screen(Component.literal
             return
         }
         DungeonSimClient.play(minecraft, layout.copy(), this)
+    }
+
+    /** Boss practice: plays the layout on the grid (or a generated one if it isn't playable) and drops straight into [phase]. */
+    private fun playBoss(phase: String) {
+        val base = if (layout.rooms.isNotEmpty() && layout.validate() == null) layout.copy() else DungeonLayout.generate()
+        base.boss = phase
+        DungeonSimClient.play(minecraft, base, this)
     }
 
     override fun onClose() {

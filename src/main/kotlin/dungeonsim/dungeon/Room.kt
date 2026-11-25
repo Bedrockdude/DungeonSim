@@ -45,10 +45,16 @@ class Room(val dungeon: Dungeon, val data: RoomData, val cells: List<Int>) {
     val secrets = mutableListOf<Secret>()
     /** Spots next to the weak walls a Superboom can blow open (from DungeonRoomsMod's data). */
     val superboomWalls = mutableListOf<BlockPos>()
+    /** Crypts not yet blown up, each as its blocks (see [Crypts]). */
+    val crypts = mutableListOf<Set<BlockPos>>()
     /** Floor blocks that drop away when stepped on (see [FallingFloors]). */
     val fallingFloor = HashSet<BlockPos>()
     val secretCount get() = secretChests.size + secrets.size
     val foundChests = HashSet<BlockPos>()
+    /** Secret chests taken out of the world until a player comes near (see [SecretData.reveal]). */
+    val hiddenChests = HashMap<BlockPos, net.minecraft.world.level.block.state.BlockState>()
+    /** Dungeon tick at which each hidden secret (by position) should appear, once a player has come near it. */
+    val secretRevealAt = HashMap<BlockPos, Int>()
     lateinit var behaviour: RoomBehaviour
 
     val type: RoomType get() = data.type
@@ -67,8 +73,9 @@ class Room(val dungeon: Dungeon, val data: RoomData, val cells: List<Int>) {
             1 -> {
                 // For a 1x1 the rotation is driven by door positions: mask bits are N,E,S,W.
                 when (dungeon.doorMask(cells[0])) {
-                    0b1111, 0b0101 -> Rot.NORTH
-                    0b1010 -> Rot.EAST
+                    // Straight room data has its doors north and south.
+                    0b1111, 0b1010 -> Rot.NORTH
+                    0b0101 -> Rot.EAST
                     0b1000, 0b0011, 0b1011 -> Rot.NORTH
                     0b0100, 0b1001, 0b1101 -> Rot.EAST
                     0b0010, 0b1100, 0b1110 -> Rot.SOUTH
@@ -369,6 +376,7 @@ class Room(val dungeon: Dungeon, val data: RoomData, val cells: List<Int>) {
             secretChests += BlockPos(cornerX + rotation.rx(x, z), d.bottom + i / area, cornerZ + rotation.rz(x, z))
         }
         SecretData.setup(this, level)
+        Crypts.setup(this)
     }
 
     companion object {

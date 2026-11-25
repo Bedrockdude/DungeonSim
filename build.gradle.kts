@@ -70,10 +70,31 @@ kotlin {
 loom {
     runs {
         named("client") {
+            // gradlew runClient -Pbench="<saved layout>": plays that layout unattended in run-bench, for a mod
+            // under test (cgc) to run. Its results go to run-bench/cgc-bench.
+            (project.findProperty("bench") as String?)?.let { layout ->
+                runDir("run-bench")
+                vmArg("-Ddungeonsim.bench.layout=$layout")
+                vmArg("-Dcgc.bench=true")
+                (project.findProperty("benchRepeat") as String?)?.let {
+                    vmArg("-Ddungeonsim.bench.repeat=$it")
+                    vmArg("-Dcgc.bench.repeat=$it")
+                }
+            }
+            // gradlew runClient -PstudioBatch=<room or "first">: opens the Route Studio there and has cgc generate every
+            // studio room's door routes (into run-bench/config/cgc/doorroutes), then closes.
+            (project.findProperty("studioBatch") as String?)?.let { room ->
+                runDir("run-bench")
+                vmArg("-Ddungeonsim.studio=$room")
+                vmArg("-Dcgc.routes.batch=true")
+                (project.findProperty("studioForce") as String?)?.let { vmArg("-Dcgc.routes.batch.force=true") }
+            }
             if (project.hasProperty("autotest")) {
                 vmArg("-Ddungeonsim.autotest=true")
                 runDir("run-test")
                 (project.findProperty("autotestCmd") as String?)?.let { vmArg("-Ddungeonsim.autotest.cmd=$it") }
+                // -PautotestBoss=p5 (or p5:dragons): the unattended run goes into that boss phase instead of a dungeon.
+                (project.findProperty("autotestBoss") as String?)?.let { vmArg("-Ddungeonsim.autotest.boss=$it") }
             }
         }
     }

@@ -1,0 +1,4 @@
+{
+ "_comment": "Floors that drop away when walked on, per room. block = 1.8 'id:meta' as in the room data, y = absolute height. Only blocks one thick with a drop of 3+ below them collapse. Fill in more from Dungeon Recorder's fallingFloors data.",
+ "New Trap": [{ "block": "1:5", "y": 68 }]
+}
